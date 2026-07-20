@@ -1,0 +1,2881 @@
+resume_text,category
+"Arjun - Data Analyst
+    Education: B.Com
+    Summary: Experienced in building predictive models and analyzing large datasets.
+    Experience: 6 years of experience working as a Data Analyst.
+    Skills: SQL, Pandas, Scikit-learn, Statistics, NLP, TensorFlow, Computer Vision
+    Tools: Jupyter Notebook, AWS SageMaker, Git",Data Science
+"Vikram - DevOps Engineer
+    Education: B.Sc in Data Science
+    Summary: Focused on improving system reliability and deployment speed.
+    Experience: 2 years of experience working as a DevOps Engineer.
+    Skills: AWS, Kubernetes, Infrastructure as Code, Monitoring, Linux, Azure, Terraform
+    Tools: Jenkins, Grafana, Terraform",DevOps
+"Ananya - SEO Specialist
+    Education: BCA
+    Summary: Enjoys crafting data driven marketing campaigns that convert.
+    Experience: 4 years of experience working as a SEO Specialist.
+    Skills: A/B Testing, Content Marketing, Google Ads, PPC, Email Marketing, Google Analytics, Marketing Automation
+    Tools: SEMrush, HubSpot, Google Analytics",Digital Marketing
+"Isha - Talent Acquisition Specialist
+    Education: B.Com
+    Summary: Experienced in managing end to end recruitment cycles.
+    Experience: 1 years of experience working as a Talent Acquisition Specialist.
+    Skills: Payroll, Conflict Resolution, Labor Law, Employee Engagement, Talent Acquisition, HRIS, Performance Management
+    Tools: Workday, LinkedIn Recruiter, Excel",HR
+"Karan - SEO Specialist
+    Education: B.Sc in Data Science
+    Summary: Skilled in running paid campaigns and analyzing performance metrics.
+    Experience: 3 years of experience working as a SEO Specialist.
+    Skills: SEO, PPC, A/B Testing, Email Marketing, Social Media Marketing, Google Ads, Google Analytics
+    Tools: SEMrush, Google Analytics, HubSpot",Digital Marketing
+"Divya - Salesforce Consultant
+    Education: B.Tech in Computer Science
+    Summary: Focused on optimizing business processes with Salesforce Flows.
+    Experience: 1 years of experience working as a Salesforce Consultant.
+    Skills: REST API, Validation Rules, Visualforce, Process Builder, Triggers, Data Modeling, SOSL
+    Tools: SFDX, Salesforce CLI, Workbench",Salesforce Developer
+"Rohan - HR Manager
+    Education: B.Tech in Computer Science
+    Summary: Enjoys aligning HR practices with overall business goals.
+    Experience: 0 years of experience working as a HR Manager.
+    Skills: Recruitment, Payroll, Employee Engagement, Conflict Resolution, Onboarding, HRIS, Performance Management
+    Tools: Excel, Zoho People, LinkedIn Recruiter",HR
+"Kavya - Digital Marketing Executive
+    Education: B.Com
+    Summary: Experienced in driving organic growth through SEO and content strategy.
+    Experience: 0 years of experience working as a Digital Marketing Executive.
+    Skills: Google Analytics, Copywriting, PPC, A/B Testing, Brand Strategy, Marketing Automation, SEO
+    Tools: Canva, Mailchimp, HubSpot",Digital Marketing
+"Neha - AI Researcher
+    Education: M.Tech in Computer Engineering
+    Summary: Focused on solving business problems through data driven approaches.
+    Experience: 2 years of experience working as a AI Researcher.
+    Skills: Power BI, TensorFlow, Scikit-learn, Machine Learning, Deep Learning, Pandas, Computer Vision
+    Tools: AWS SageMaker, Tableau, Git",Data Science
+"Pooja - Site Reliability Engineer
+    Education: M.Tech in Computer Engineering
+    Summary: Skilled in container orchestration and cloud native architectures.
+    Experience: 6 years of experience working as a Site Reliability Engineer.
+    Skills: Ansible, Jenkins, Linux, Docker, Azure, Kubernetes, Infrastructure as Code
+    Tools: Grafana, Kubernetes, Prometheus",DevOps
+"Aarav - Data Scientist
+    Education: B.Tech in Electronics
+    Summary: Skilled in developing machine learning pipelines from raw data to deployment.
+    Experience: 5 years of experience working as a Data Scientist.
+    Skills: Computer Vision, Statistics, Keras, Pandas, TensorFlow, Machine Learning, NumPy
+    Tools: AWS SageMaker, Jupyter Notebook, Tableau",Data Science
+"Priya - People Operations
+    Education: M.Tech in Computer Engineering
+    Summary: Experienced in managing end to end recruitment cycles.
+    Experience: 0 years of experience working as a People Operations.
+    Skills: Training and Development, Recruitment, Onboarding, HRIS, Labor Law, Conflict Resolution, Performance Management
+    Tools: Zoho People, LinkedIn Recruiter, SAP SuccessFactors",HR
+"Arjun - Site Reliability Engineer
+    Education: M.Tech in Computer Engineering
+    Summary: Experienced in automating deployment pipelines and infrastructure management.
+    Experience: 3 years of experience working as a Site Reliability Engineer.
+    Skills: Azure, Linux, Docker, Monitoring, Git, Infrastructure as Code, Bash Scripting
+    Tools: Terraform, Jenkins, Prometheus",DevOps
+"Isha - Talent Acquisition Specialist
+    Education: B.E in Information Technology
+    Summary: Enjoys aligning HR practices with overall business goals.
+    Experience: 3 years of experience working as a Talent Acquisition Specialist.
+    Skills: Training and Development, HRIS, Conflict Resolution, Employee Engagement, Performance Management, Onboarding, Payroll
+    Tools: Zoho People, Excel, SAP SuccessFactors",HR
+"Rahul - Data Scientist
+    Education: M.Tech in Computer Engineering
+    Summary: Skilled in developing machine learning pipelines from raw data to deployment.
+    Experience: 4 years of experience working as a Data Scientist.
+    Skills: Statistics, Data Visualization, Machine Learning, Matplotlib, Power BI, Keras, Python
+    Tools: Jupyter Notebook, Tableau, Git",Data Science
+"Aditya - Full Stack Developer
+    Education: BCA
+    Summary: Experienced with modern JavaScript frameworks and REST API integration.
+    Experience: 4 years of experience working as a Full Stack Developer.
+    Skills: Redux, REST API, CSS, Tailwind CSS, Next.js, PostgreSQL, MongoDB
+    Tools: VS Code, Postman, Figma",Web Development
+"Neha - Data Scientist
+    Education: B.Sc in Data Science
+    Summary: Skilled in developing machine learning pipelines from raw data to deployment.
+    Experience: 4 years of experience working as a Data Scientist.
+    Skills: Scikit-learn, Keras, NumPy, TensorFlow, Python, Data Visualization, Computer Vision
+    Tools: Tableau, Jupyter Notebook, AWS SageMaker",Data Science
+"Sneha - Site Reliability Engineer
+    Education: B.Tech in Electronics
+    Summary: Focused on improving system reliability and deployment speed.
+    Experience: 2 years of experience working as a Site Reliability Engineer.
+    Skills: Linux, Azure, AWS, Jenkins, Monitoring, CI CD, Kubernetes
+    Tools: Jenkins, Terraform, Prometheus",DevOps
+"Aditya - Data Scientist
+    Education: M.Tech in Computer Engineering
+    Summary: Skilled in developing machine learning pipelines from raw data to deployment.
+    Experience: 3 years of experience working as a Data Scientist.
+    Skills: Statistics, Machine Learning, Keras, Power BI, TensorFlow, Data Visualization, NumPy
+    Tools: Google Colab, AWS SageMaker, Tableau",Data Science
+"Rahul - Salesforce Consultant
+    Education: B.Tech in Electronics
+    Summary: Focused on optimizing business processes with Salesforce Flows.
+    Experience: 5 years of experience working as a Salesforce Consultant.
+    Skills: Integration, Visualforce, Validation Rules, Data Modeling, Lightning Web Components, Triggers, SOQL
+    Tools: Git, SFDX, Salesforce CLI",Salesforce Developer
+"Karan - Salesforce Administrator
+    Education: B.E in Information Technology
+    Summary: Skilled in designing scalable CRM data models and automation.
+    Experience: 3 years of experience working as a Salesforce Administrator.
+    Skills: Apex, SOSL, Process Builder, Salesforce Admin, Triggers, Validation Rules, Flows
+    Tools: Workbench, Git, Salesforce CLI",Salesforce Developer
+"Pooja - Cloud Engineer
+    Education: B.Sc in Data Science
+    Summary: Enjoys building CI CD pipelines that reduce manual effort.
+    Experience: 6 years of experience working as a Cloud Engineer.
+    Skills: AWS, Azure, Bash Scripting, Ansible, Docker, Kubernetes, Git
+    Tools: Jenkins, Kubernetes, Grafana",DevOps
+"Pooja - Data Analyst
+    Education: B.Tech in Electronics
+    Summary: Focused on solving business problems through data driven approaches.
+    Experience: 2 years of experience working as a Data Analyst.
+    Skills: Deep Learning, Keras, Scikit-learn, NLP, Computer Vision, SQL, Machine Learning
+    Tools: Google Colab, AWS SageMaker, Jupyter Notebook",Data Science
+"Arjun - HR Manager
+    Education: M.Tech in Computer Engineering
+    Summary: Enjoys aligning HR practices with overall business goals.
+    Experience: 4 years of experience working as a HR Manager.
+    Skills: Recruitment, Labor Law, Conflict Resolution, Training and Development, Employee Engagement, Onboarding, Performance Management
+    Tools: LinkedIn Recruiter, Workday, Zoho People",HR
+"Arjun - Full Stack Developer
+    Education: BCA
+    Summary: Experienced with modern JavaScript frameworks and REST API integration.
+    Experience: 2 years of experience working as a Full Stack Developer.
+    Skills: Express, Tailwind CSS, JavaScript, CSS, Bootstrap, Next.js, Redux
+    Tools: Figma, Git, Docker",Web Development
+"Aarav - Infrastructure Engineer
+    Education: B.Com
+    Summary: Skilled in container orchestration and cloud native architectures.
+    Experience: 2 years of experience working as a Infrastructure Engineer.
+    Skills: Git, Terraform, Jenkins, Azure, Ansible, Docker, Infrastructure as Code
+    Tools: Jenkins, Prometheus, Terraform",DevOps
+"Divya - Content Strategist
+    Education: BCA
+    Summary: Enjoys crafting data driven marketing campaigns that convert.
+    Experience: 0 years of experience working as a Content Strategist.
+    Skills: Copywriting, Social Media Marketing, Google Ads, Marketing Automation, Content Marketing, PPC, Brand Strategy
+    Tools: Mailchimp, SEMrush, HubSpot",Digital Marketing
+"Rohan - Marketing Analyst
+    Education: BCA
+    Summary: Experienced in driving organic growth through SEO and content strategy.
+    Experience: 5 years of experience working as a Marketing Analyst.
+    Skills: A/B Testing, Social Media Marketing, Content Marketing, Copywriting, Brand Strategy, Google Ads, Google Analytics
+    Tools: Canva, SEMrush, Mailchimp",Digital Marketing
+"Aarav - People Operations
+    Education: MBA in Human Resources
+    Summary: Experienced in managing end to end recruitment cycles.
+    Experience: 6 years of experience working as a People Operations.
+    Skills: Recruitment, Employee Engagement, Performance Management, Conflict Resolution, Onboarding, Payroll, Talent Acquisition
+    Tools: SAP SuccessFactors, Workday, Excel",HR
+"Sneha - Data Scientist
+    Education: M.Tech in Computer Engineering
+    Summary: Passionate about extracting insights from data using statistical methods.
+    Experience: 0 years of experience working as a Data Scientist.
+    Skills: Scikit-learn, NumPy, NLP, Pandas, Statistics, Data Visualization, Computer Vision
+    Tools: Git, AWS SageMaker, Jupyter Notebook",Data Science
+"Pooja - Digital Marketing Executive
+    Education: B.Tech in Computer Science
+    Summary: Focused on building brand presence across digital channels.
+    Experience: 4 years of experience working as a Digital Marketing Executive.
+    Skills: A/B Testing, PPC, Social Media Marketing, Brand Strategy, Email Marketing, Google Analytics, SEO
+    Tools: Mailchimp, HubSpot, Canva",Digital Marketing
+"Aarav - Data Analyst
+    Education: B.Com
+    Summary: Experienced in building predictive models and analyzing large datasets.
+    Experience: 5 years of experience working as a Data Analyst.
+    Skills: Pandas, Keras, Computer Vision, TensorFlow, Scikit-learn, Python, Statistics
+    Tools: Git, Jupyter Notebook, AWS SageMaker",Data Science
+"Ananya - SEO Specialist
+    Education: BCA
+    Summary: Experienced in driving organic growth through SEO and content strategy.
+    Experience: 2 years of experience working as a SEO Specialist.
+    Skills: Email Marketing, Copywriting, Brand Strategy, Content Marketing, SEO, PPC, Social Media Marketing
+    Tools: Mailchimp, SEMrush, Google Analytics",Digital Marketing
+"Rohan - Infrastructure Engineer
+    Education: B.E in Information Technology
+    Summary: Enjoys building CI CD pipelines that reduce manual effort.
+    Experience: 6 years of experience working as a Infrastructure Engineer.
+    Skills: Azure, Linux, Kubernetes, Ansible, Jenkins, AWS, CI CD
+    Tools: Jenkins, Grafana, Terraform",DevOps
+"Isha - Marketing Analyst
+    Education: B.E in Information Technology
+    Summary: Focused on building brand presence across digital channels.
+    Experience: 1 years of experience working as a Marketing Analyst.
+    Skills: A/B Testing, Marketing Automation, PPC, Google Ads, Brand Strategy, Copywriting, Email Marketing
+    Tools: HubSpot, Mailchimp, Canva",Digital Marketing
+"Sameer - Backend Developer
+    Education: MCA
+    Summary: Skilled in building responsive and scalable web applications.
+    Experience: 3 years of experience working as a Backend Developer.
+    Skills: PostgreSQL, React, REST API, Express, HTML, MongoDB, Redux
+    Tools: Docker, Postman, VS Code",Web Development
+"Neha - Talent Acquisition Specialist
+    Education: B.Tech in Electronics
+    Summary: Experienced in managing end to end recruitment cycles.
+    Experience: 4 years of experience working as a Talent Acquisition Specialist.
+    Skills: HRIS, Talent Acquisition, Onboarding, Performance Management, Training and Development, Conflict Resolution, Labor Law
+    Tools: LinkedIn Recruiter, Zoho People, Workday",HR
+"Kavya - Salesforce Administrator
+    Education: B.Sc in Data Science
+    Summary: Focused on optimizing business processes with Salesforce Flows.
+    Experience: 1 years of experience working as a Salesforce Administrator.
+    Skills: Data Modeling, SOQL, Salesforce Admin, Apex, Process Builder, Visualforce, SOSL
+    Tools: Workbench, SFDX, Git",Salesforce Developer
+"Ananya - Site Reliability Engineer
+    Education: BCA
+    Summary: Enjoys building CI CD pipelines that reduce manual effort.
+    Experience: 6 years of experience working as a Site Reliability Engineer.
+    Skills: Bash Scripting, CI CD, Infrastructure as Code, Jenkins, Docker, Terraform, Linux
+    Tools: Jenkins, Prometheus, Terraform",DevOps
+"Aarav - Data Scientist
+    Education: B.Sc in Data Science
+    Summary: Passionate about extracting insights from data using statistical methods.
+    Experience: 2 years of experience working as a Data Scientist.
+    Skills: Machine Learning, Deep Learning, Power BI, Scikit-learn, Matplotlib, Python, NumPy
+    Tools: AWS SageMaker, Jupyter Notebook, Google Colab",Data Science
+"Rahul - Marketing Analyst
+    Education: B.Sc in Data Science
+    Summary: Experienced in driving organic growth through SEO and content strategy.
+    Experience: 0 years of experience working as a Marketing Analyst.
+    Skills: Email Marketing, Brand Strategy, Copywriting, PPC, Content Marketing, Google Ads, SEO
+    Tools: Google Analytics, Canva, Mailchimp",Digital Marketing
+"Rohan - CRM Developer
+    Education: B.Tech in Electronics
+    Summary: Experienced in building custom Salesforce solutions using Apex and LWC.
+    Experience: 1 years of experience working as a CRM Developer.
+    Skills: SOQL, Triggers, Apex, SOSL, Validation Rules, Visualforce, REST API
+    Tools: Salesforce CLI, SFDX, Workbench",Salesforce Developer
+"Neha - Web Developer
+    Education: B.Tech in Computer Science
+    Summary: Skilled in building responsive and scalable web applications.
+    Experience: 2 years of experience working as a Web Developer.
+    Skills: REST API, GraphQL, MongoDB, Tailwind CSS, Redux, CSS, PostgreSQL
+    Tools: Docker, VS Code, Figma",Web Development
+"Sameer - Salesforce Administrator
+    Education: B.E in Information Technology
+    Summary: Experienced in building custom Salesforce solutions using Apex and LWC.
+    Experience: 5 years of experience working as a Salesforce Administrator.
+    Skills: SOQL, Lightning Web Components, Integration, Visualforce, Triggers, REST API, Validation Rules
+    Tools: SFDX, Workbench, Git",Salesforce Developer
+"Kavya - AI Researcher
+    Education: M.Tech in Computer Engineering
+    Summary: Passionate about extracting insights from data using statistical methods.
+    Experience: 2 years of experience working as a AI Researcher.
+    Skills: Power BI, Statistics, TensorFlow, Data Visualization, Deep Learning, Scikit-learn, Computer Vision
+    Tools: AWS SageMaker, Jupyter Notebook, Tableau",Data Science
+"Sameer - Digital Marketing Executive
+    Education: B.Tech in Computer Science
+    Summary: Focused on building brand presence across digital channels.
+    Experience: 3 years of experience working as a Digital Marketing Executive.
+    Skills: Google Ads, Copywriting, Email Marketing, Brand Strategy, Marketing Automation, PPC, Google Analytics
+    Tools: SEMrush, HubSpot, Mailchimp",Digital Marketing
+"Isha - DevOps Engineer
+    Education: B.E in Information Technology
+    Summary: Experienced in automating deployment pipelines and infrastructure management.
+    Experience: 0 years of experience working as a DevOps Engineer.
+    Skills: Ansible, Bash Scripting, Git, CI CD, Kubernetes, Monitoring, Infrastructure as Code
+    Tools: Terraform, Prometheus, Kubernetes",DevOps
+"Rahul - AI Researcher
+    Education: M.Tech in Computer Engineering
+    Summary: Experienced in building predictive models and analyzing large datasets.
+    Experience: 4 years of experience working as a AI Researcher.
+    Skills: Matplotlib, Computer Vision, Deep Learning, TensorFlow, Statistics, Data Visualization, NumPy
+    Tools: Jupyter Notebook, AWS SageMaker, Google Colab",Data Science
+"Divya - Full Stack Developer
+    Education: B.Com
+    Summary: Skilled in building responsive and scalable web applications.
+    Experience: 1 years of experience working as a Full Stack Developer.
+    Skills: Redux, Tailwind CSS, JavaScript, HTML, Bootstrap, GraphQL, MongoDB
+    Tools: Docker, Figma, Postman",Web Development
+"Aarav - Data Analyst
+    Education: B.Tech in Computer Science
+    Summary: Passionate about extracting insights from data using statistical methods.
+    Experience: 2 years of experience working as a Data Analyst.
+    Skills: Deep Learning, Data Visualization, Statistics, Matplotlib, TensorFlow, NumPy, Machine Learning
+    Tools: AWS SageMaker, Jupyter Notebook, Google Colab",Data Science
+"Priya - Content Strategist
+    Education: MBA in Human Resources
+    Summary: Experienced in driving organic growth through SEO and content strategy.
+    Experience: 2 years of experience working as a Content Strategist.
+    Skills: Email Marketing, Social Media Marketing, A/B Testing, SEO, Brand Strategy, Google Analytics, Marketing Automation
+    Tools: Google Analytics, HubSpot, Mailchimp",Digital Marketing
+"Aarav - Content Strategist
+    Education: MBA in Human Resources
+    Summary: Enjoys crafting data driven marketing campaigns that convert.
+    Experience: 6 years of experience working as a Content Strategist.
+    Skills: Copywriting, Google Ads, A/B Testing, Brand Strategy, Email Marketing, Content Marketing, Google Analytics
+    Tools: Google Analytics, Mailchimp, HubSpot",Digital Marketing
+"Aditya - Infrastructure Engineer
+    Education: B.Tech in Computer Science
+    Summary: Skilled in container orchestration and cloud native architectures.
+    Experience: 5 years of experience working as a Infrastructure Engineer.
+    Skills: CI CD, Azure, Git, Ansible, Bash Scripting, Docker, Monitoring
+    Tools: Kubernetes, Prometheus, Jenkins",DevOps
+"Arjun - Cloud Engineer
+    Education: MCA
+    Summary: Enjoys building CI CD pipelines that reduce manual effort.
+    Experience: 6 years of experience working as a Cloud Engineer.
+    Skills: Terraform, Infrastructure as Code, Linux, CI CD, Jenkins, Ansible, Kubernetes
+    Tools: Kubernetes, Prometheus, Grafana",DevOps
+"Rahul - Talent Acquisition Specialist
+    Education: MBA in Human Resources
+    Summary: Focused on building positive workplace culture and retention strategies.
+    Experience: 4 years of experience working as a Talent Acquisition Specialist.
+    Skills: Recruitment, HRIS, Talent Acquisition, Labor Law, Onboarding, Training and Development, Conflict Resolution
+    Tools: Excel, Workday, LinkedIn Recruiter",HR
+"Vikram - HR Executive
+    Education: B.Sc in Data Science
+    Summary: Experienced in managing end to end recruitment cycles.
+    Experience: 0 years of experience working as a HR Executive.
+    Skills: Talent Acquisition, Recruitment, HRIS, Training and Development, Onboarding, Payroll, Performance Management
+    Tools: Zoho People, LinkedIn Recruiter, Excel",HR
+"Rahul - Frontend Developer
+    Education: B.Com
+    Summary: Focused on writing clean, maintainable code for web platforms.
+    Experience: 0 years of experience working as a Frontend Developer.
+    Skills: Redux, Next.js, PostgreSQL, Node.js, TypeScript, MongoDB, Express
+    Tools: VS Code, Git, Docker",Web Development
+"Aarav - Web Developer
+    Education: MCA
+    Summary: Experienced with modern JavaScript frameworks and REST API integration.
+    Experience: 6 years of experience working as a Web Developer.
+    Skills: JavaScript, MongoDB, Bootstrap, Next.js, React, Tailwind CSS, TypeScript
+    Tools: Postman, VS Code, Git",Web Development
+"Vikram - Site Reliability Engineer
+    Education: BCA
+    Summary: Skilled in container orchestration and cloud native architectures.
+    Experience: 5 years of experience working as a Site Reliability Engineer.
+    Skills: Linux, Kubernetes, Monitoring, Ansible, CI CD, Infrastructure as Code, Jenkins
+    Tools: Terraform, Grafana, Prometheus",DevOps
+"Rohan - Full Stack Developer
+    Education: B.E in Information Technology
+    Summary: Skilled in building responsive and scalable web applications.
+    Experience: 6 years of experience working as a Full Stack Developer.
+    Skills: Redux, Express, Tailwind CSS, TypeScript, JavaScript, Next.js, MongoDB
+    Tools: Git, Figma, VS Code",Web Development
+"Priya - Site Reliability Engineer
+    Education: B.Com
+    Summary: Experienced in automating deployment pipelines and infrastructure management.
+    Experience: 2 years of experience working as a Site Reliability Engineer.
+    Skills: Monitoring, AWS, Azure, Terraform, Docker, CI CD, Kubernetes
+    Tools: Jenkins, Grafana, Terraform",DevOps
+"Sneha - HR Executive
+    Education: BCA
+    Summary: Skilled in employee engagement and organizational development.
+    Experience: 1 years of experience working as a HR Executive.
+    Skills: Conflict Resolution, Payroll, Onboarding, Performance Management, Recruitment, Labor Law, Employee Engagement
+    Tools: Workday, Zoho People, Excel",HR
+"Neha - Data Scientist
+    Education: MCA
+    Summary: Skilled in developing machine learning pipelines from raw data to deployment.
+    Experience: 6 years of experience working as a Data Scientist.
+    Skills: Python, SQL, Statistics, NLP, Matplotlib, Power BI, Deep Learning
+    Tools: Tableau, Google Colab, Git",Data Science
+"Rahul - Backend Developer
+    Education: M.Tech in Computer Engineering
+    Summary: Skilled in building responsive and scalable web applications.
+    Experience: 0 years of experience working as a Backend Developer.
+    Skills: Bootstrap, Redux, JavaScript, TypeScript, Next.js, Tailwind CSS, GraphQL
+    Tools: Figma, Postman, Docker",Web Development
+"Karan - CRM Developer
+    Education: B.E in Information Technology
+    Summary: Experienced in building custom Salesforce solutions using Apex and LWC.
+    Experience: 6 years of experience working as a CRM Developer.
+    Skills: SOSL, Process Builder, Visualforce, Triggers, Salesforce Admin, Lightning Web Components, Flows
+    Tools: VS Code, SFDX, Salesforce CLI",Salesforce Developer
+"Pooja - Talent Acquisition Specialist
+    Education: B.Sc in Data Science
+    Summary: Focused on building positive workplace culture and retention strategies.
+    Experience: 2 years of experience working as a Talent Acquisition Specialist.
+    Skills: Talent Acquisition, Payroll, Onboarding, Training and Development, Conflict Resolution, Performance Management, Recruitment
+    Tools: Zoho People, Workday, SAP SuccessFactors",HR
+"Kavya - Content Strategist
+    Education: B.Tech in Computer Science
+    Summary: Skilled in running paid campaigns and analyzing performance metrics.
+    Experience: 3 years of experience working as a Content Strategist.
+    Skills: Marketing Automation, Social Media Marketing, Google Ads, Email Marketing, Content Marketing, Copywriting, SEO
+    Tools: SEMrush, Mailchimp, Canva",Digital Marketing
+"Rahul - AI Researcher
+    Education: B.Com
+    Summary: Focused on solving business problems through data driven approaches.
+    Experience: 6 years of experience working as a AI Researcher.
+    Skills: Scikit-learn, Deep Learning, Data Visualization, NumPy, Machine Learning, Matplotlib, Computer Vision
+    Tools: Google Colab, Jupyter Notebook, Git",Data Science
+"Aarav - ML Engineer
+    Education: MCA
+    Summary: Passionate about extracting insights from data using statistical methods.
+    Experience: 6 years of experience working as a ML Engineer.
+    Skills: Pandas, Deep Learning, Computer Vision, TensorFlow, Keras, SQL, Machine Learning
+    Tools: Jupyter Notebook, Tableau, AWS SageMaker",Data Science
+"Divya - Salesforce Administrator
+    Education: B.Com
+    Summary: Experienced in building custom Salesforce solutions using Apex and LWC.
+    Experience: 6 years of experience working as a Salesforce Administrator.
+    Skills: SOSL, Visualforce, Lightning Web Components, REST API, Integration, Triggers, SOQL
+    Tools: Salesforce CLI, SFDX, Git",Salesforce Developer
+"Vikram - Talent Acquisition Specialist
+    Education: MCA
+    Summary: Experienced in managing end to end recruitment cycles.
+    Experience: 0 years of experience working as a Talent Acquisition Specialist.
+    Skills: Employee Engagement, Labor Law, Conflict Resolution, HRIS, Recruitment, Onboarding, Talent Acquisition
+    Tools: Zoho People, Excel, Workday",HR
+"Pooja - ML Engineer
+    Education: B.Sc in Data Science
+    Summary: Skilled in developing machine learning pipelines from raw data to deployment.
+    Experience: 0 years of experience working as a ML Engineer.
+    Skills: Statistics, Computer Vision, NLP, Matplotlib, Power BI, NumPy, Pandas
+    Tools: Jupyter Notebook, Tableau, Google Colab",Data Science
+"Sameer - Salesforce Consultant
+    Education: B.Tech in Electronics
+    Summary: Experienced in building custom Salesforce solutions using Apex and LWC.
+    Experience: 0 years of experience working as a Salesforce Consultant.
+    Skills: Integration, Lightning Web Components, Flows, Process Builder, Triggers, Apex, Visualforce
+    Tools: Git, SFDX, Workbench",Salesforce Developer
+"Sneha - Web Developer
+    Education: M.Tech in Computer Engineering
+    Summary: Skilled in building responsive and scalable web applications.
+    Experience: 4 years of experience working as a Web Developer.
+    Skills: TypeScript, REST API, Node.js, Redux, PostgreSQL, Next.js, React
+    Tools: VS Code, Docker, Figma",Web Development
+"Rahul - Full Stack Developer
+    Education: MBA in Human Resources
+    Summary: Skilled in building responsive and scalable web applications.
+    Experience: 0 years of experience working as a Full Stack Developer.
+    Skills: TypeScript, Next.js, PostgreSQL, React, GraphQL, HTML, Bootstrap
+    Tools: Git, Figma, VS Code",Web Development
+"Vikram - Salesforce Consultant
+    Education: B.Sc in Data Science
+    Summary: Focused on optimizing business processes with Salesforce Flows.
+    Experience: 1 years of experience working as a Salesforce Consultant.
+    Skills: Flows, Apex, SOSL, REST API, Lightning Web Components, Salesforce Admin, Process Builder
+    Tools: Workbench, SFDX, Git",Salesforce Developer
+"Isha - HR Manager
+    Education: B.Sc in Data Science
+    Summary: Skilled in employee engagement and organizational development.
+    Experience: 4 years of experience working as a HR Manager.
+    Skills: Conflict Resolution, Performance Management, Labor Law, Onboarding, Training and Development, Recruitment, Employee Engagement
+    Tools: LinkedIn Recruiter, Workday, Zoho People",HR
+"Priya - Cloud Engineer
+    Education: MCA
+    Summary: Focused on improving system reliability and deployment speed.
+    Experience: 5 years of experience working as a Cloud Engineer.
+    Skills: Git, Bash Scripting, Linux, Infrastructure as Code, CI CD, Kubernetes, AWS
+    Tools: Terraform, Jenkins, Grafana",DevOps
+"Rahul - Marketing Analyst
+    Education: B.Sc in Data Science
+    Summary: Enjoys crafting data driven marketing campaigns that convert.
+    Experience: 4 years of experience working as a Marketing Analyst.
+    Skills: Copywriting, A/B Testing, Marketing Automation, Content Marketing, Brand Strategy, Email Marketing, Google Analytics
+    Tools: HubSpot, Mailchimp, SEMrush",Digital Marketing
+"Divya - ML Engineer
+    Education: MBA in Human Resources
+    Summary: Passionate about extracting insights from data using statistical methods.
+    Experience: 3 years of experience working as a ML Engineer.
+    Skills: Pandas, SQL, Machine Learning, Power BI, Statistics, Scikit-learn, Deep Learning
+    Tools: Git, Google Colab, Jupyter Notebook",Data Science
+"Priya - DevOps Engineer
+    Education: BCA
+    Summary: Enjoys building CI CD pipelines that reduce manual effort.
+    Experience: 1 years of experience working as a DevOps Engineer.
+    Skills: Docker, Kubernetes, Linux, AWS, Infrastructure as Code, Bash Scripting, Azure
+    Tools: Kubernetes, Terraform, Jenkins",DevOps
+"Kavya - ML Engineer
+    Education: B.Tech in Electronics
+    Summary: Passionate about extracting insights from data using statistical methods.
+    Experience: 5 years of experience working as a ML Engineer.
+    Skills: NLP, SQL, Power BI, Deep Learning, Scikit-learn, Matplotlib, Machine Learning
+    Tools: Google Colab, Jupyter Notebook, AWS SageMaker",Data Science
+"Arjun - Web Developer
+    Education: BCA
+    Summary: Experienced with modern JavaScript frameworks and REST API integration.
+    Experience: 1 years of experience working as a Web Developer.
+    Skills: Node.js, HTML, PostgreSQL, Next.js, CSS, Express, REST API
+    Tools: Postman, Docker, VS Code",Web Development
+"Ananya - Infrastructure Engineer
+    Education: B.Sc in Data Science
+    Summary: Focused on improving system reliability and deployment speed.
+    Experience: 5 years of experience working as a Infrastructure Engineer.
+    Skills: Docker, CI CD, Kubernetes, Jenkins, Ansible, Linux, Monitoring
+    Tools: Kubernetes, Jenkins, Prometheus",DevOps
+"Sameer - Data Analyst
+    Education: MCA
+    Summary: Focused on solving business problems through data driven approaches.
+    Experience: 0 years of experience working as a Data Analyst.
+    Skills: NumPy, Scikit-learn, TensorFlow, Power BI, Python, SQL, Data Visualization
+    Tools: Jupyter Notebook, Tableau, Git",Data Science
+"Rohan - HR Executive
+    Education: MBA in Human Resources
+    Summary: Focused on building positive workplace culture and retention strategies.
+    Experience: 0 years of experience working as a HR Executive.
+    Skills: Labor Law, Onboarding, Employee Engagement, Payroll, Talent Acquisition, HRIS, Performance Management
+    Tools: Zoho People, LinkedIn Recruiter, SAP SuccessFactors",HR
+"Arjun - SEO Specialist
+    Education: B.Tech in Computer Science
+    Summary: Focused on building brand presence across digital channels.
+    Experience: 3 years of experience working as a SEO Specialist.
+    Skills: Copywriting, A/B Testing, Marketing Automation, Content Marketing, Brand Strategy, Social Media Marketing, Google Ads
+    Tools: Canva, Mailchimp, Google Analytics",Digital Marketing
+"Neha - ML Engineer
+    Education: B.Com
+    Summary: Experienced in building predictive models and analyzing large datasets.
+    Experience: 2 years of experience working as a ML Engineer.
+    Skills: Power BI, Python, SQL, TensorFlow, Deep Learning, Statistics, Computer Vision
+    Tools: Tableau, Google Colab, Jupyter Notebook",Data Science
+"Ananya - Digital Marketing Executive
+    Education: M.Tech in Computer Engineering
+    Summary: Skilled in running paid campaigns and analyzing performance metrics.
+    Experience: 3 years of experience working as a Digital Marketing Executive.
+    Skills: Copywriting, PPC, Brand Strategy, Social Media Marketing, Google Ads, Google Analytics, A/B Testing
+    Tools: HubSpot, Google Analytics, Canva",Digital Marketing
+"Neha - CRM Developer
+    Education: M.Tech in Computer Engineering
+    Summary: Experienced in building custom Salesforce solutions using Apex and LWC.
+    Experience: 6 years of experience working as a CRM Developer.
+    Skills: SOQL, Visualforce, Apex, Flows, Validation Rules, Process Builder, Lightning Web Components
+    Tools: SFDX, Salesforce CLI, VS Code",Salesforce Developer
+"Arjun - Infrastructure Engineer
+    Education: B.Sc in Data Science
+    Summary: Skilled in container orchestration and cloud native architectures.
+    Experience: 0 years of experience working as a Infrastructure Engineer.
+    Skills: Monitoring, Azure, AWS, Bash Scripting, Infrastructure as Code, Terraform, Git
+    Tools: Terraform, Jenkins, Grafana",DevOps
+"Ananya - Salesforce Consultant
+    Education: MCA
+    Summary: Experienced in building custom Salesforce solutions using Apex and LWC.
+    Experience: 6 years of experience working as a Salesforce Consultant.
+    Skills: SOSL, Salesforce Admin, REST API, Integration, Lightning Web Components, Apex, SOQL
+    Tools: Salesforce CLI, SFDX, Git",Salesforce Developer
+"Pooja - Salesforce Administrator
+    Education: B.Com
+    Summary: Focused on optimizing business processes with Salesforce Flows.
+    Experience: 6 years of experience working as a Salesforce Administrator.
+    Skills: Salesforce Admin, Flows, Lightning Web Components, REST API, SOQL, Data Modeling, Visualforce
+    Tools: Workbench, VS Code, Git",Salesforce Developer
+"Rahul - Site Reliability Engineer
+    Education: B.Tech in Computer Science
+    Summary: Skilled in container orchestration and cloud native architectures.
+    Experience: 0 years of experience working as a Site Reliability Engineer.
+    Skills: Jenkins, Docker, Monitoring, Azure, Git, Infrastructure as Code, Terraform
+    Tools: Jenkins, Terraform, Kubernetes",DevOps
+"Rahul - AI Researcher
+    Education: M.Tech in Computer Engineering
+    Summary: Experienced in building predictive models and analyzing large datasets.
+    Experience: 5 years of experience working as a AI Researcher.
+    Skills: Pandas, Statistics, Machine Learning, TensorFlow, Python, Power BI, Keras
+    Tools: Google Colab, Tableau, Jupyter Notebook",Data Science
+"Pooja - DevOps Engineer
+    Education: B.Sc in Data Science
+    Summary: Experienced in automating deployment pipelines and infrastructure management.
+    Experience: 6 years of experience working as a DevOps Engineer.
+    Skills: Ansible, Linux, Docker, Infrastructure as Code, Git, Jenkins, Kubernetes
+    Tools: Terraform, Prometheus, Grafana",DevOps
+"Vikram - Frontend Developer
+    Education: MBA in Human Resources
+    Summary: Skilled in building responsive and scalable web applications.
+    Experience: 6 years of experience working as a Frontend Developer.
+    Skills: REST API, JavaScript, Next.js, PostgreSQL, CSS, Express, TypeScript
+    Tools: VS Code, Postman, Git",Web Development
+"Rahul - Salesforce Developer
+    Education: B.Com
+    Summary: Enjoys solving complex business logic problems within the Salesforce platform.
+    Experience: 5 years of experience working as a Salesforce Developer.
+    Skills: Process Builder, Triggers, Apex, Salesforce Admin, SOQL, Data Modeling, Lightning Web Components
+    Tools: Salesforce CLI, VS Code, Workbench",Salesforce Developer
+"Divya - Site Reliability Engineer
+    Education: MBA in Human Resources
+    Summary: Focused on improving system reliability and deployment speed.
+    Experience: 3 years of experience working as a Site Reliability Engineer.
+    Skills: AWS, CI CD, Monitoring, Kubernetes, Docker, Ansible, Azure
+    Tools: Terraform, Kubernetes, Grafana",DevOps
+"Pooja - Data Analyst
+    Education: MCA
+    Summary: Focused on solving business problems through data driven approaches.
+    Experience: 3 years of experience working as a Data Analyst.
+    Skills: Data Visualization, NLP, Power BI, Matplotlib, SQL, Scikit-learn, Deep Learning
+    Tools: Google Colab, Tableau, Git",Data Science
+"Ananya - Digital Marketing Executive
+    Education: B.Tech in Electronics
+    Summary: Focused on building brand presence across digital channels.
+    Experience: 2 years of experience working as a Digital Marketing Executive.
+    Skills: Social Media Marketing, PPC, Copywriting, Brand Strategy, A/B Testing, Google Ads, Google Analytics
+    Tools: HubSpot, Canva, Google Analytics",Digital Marketing
+"Sameer - Cloud Engineer
+    Education: MBA in Human Resources
+    Summary: Experienced in automating deployment pipelines and infrastructure management.
+    Experience: 6 years of experience working as a Cloud Engineer.
+    Skills: Jenkins, CI CD, Docker, Bash Scripting, AWS, Monitoring, Git
+    Tools: Prometheus, Grafana, Terraform",DevOps
+"Karan - Full Stack Developer
+    Education: BCA
+    Summary: Focused on writing clean, maintainable code for web platforms.
+    Experience: 0 years of experience working as a Full Stack Developer.
+    Skills: MongoDB, JavaScript, Tailwind CSS, Express, Bootstrap, Redux, CSS
+    Tools: Postman, Git, Docker",Web Development
+"Priya - Infrastructure Engineer
+    Education: B.E in Information Technology
+    Summary: Skilled in container orchestration and cloud native architectures.
+    Experience: 0 years of experience working as a Infrastructure Engineer.
+    Skills: Infrastructure as Code, Monitoring, Git, Linux, Ansible, Jenkins, Azure
+    Tools: Grafana, Kubernetes, Jenkins",DevOps
+"Ananya - CRM Developer
+    Education: B.Tech in Computer Science
+    Summary: Enjoys solving complex business logic problems within the Salesforce platform.
+    Experience: 4 years of experience working as a CRM Developer.
+    Skills: Flows, Triggers, Lightning Web Components, Salesforce Admin, REST API, SOSL, Process Builder
+    Tools: Workbench, Salesforce CLI, Git",Salesforce Developer
+"Rohan - CRM Developer
+    Education: M.Tech in Computer Engineering
+    Summary: Skilled in designing scalable CRM data models and automation.
+    Experience: 3 years of experience working as a CRM Developer.
+    Skills: Data Modeling, REST API, Salesforce Admin, Integration, SOSL, Validation Rules, Apex
+    Tools: SFDX, Salesforce CLI, VS Code",Salesforce Developer
+"Neha - Cloud Engineer
+    Education: B.Sc in Data Science
+    Summary: Experienced in automating deployment pipelines and infrastructure management.
+    Experience: 1 years of experience working as a Cloud Engineer.
+    Skills: Docker, Bash Scripting, Kubernetes, Infrastructure as Code, CI CD, Monitoring, Azure
+    Tools: Jenkins, Grafana, Terraform",DevOps
+"Neha - AI Researcher
+    Education: BCA
+    Summary: Experienced in building predictive models and analyzing large datasets.
+    Experience: 2 years of experience working as a AI Researcher.
+    Skills: Python, Deep Learning, SQL, Computer Vision, Pandas, Statistics, Data Visualization
+    Tools: Google Colab, Tableau, Jupyter Notebook",Data Science
+"Neha - Cloud Engineer
+    Education: B.Tech in Electronics
+    Summary: Focused on improving system reliability and deployment speed.
+    Experience: 4 years of experience working as a Cloud Engineer.
+    Skills: Infrastructure as Code, Ansible, Monitoring, Kubernetes, AWS, Jenkins, Bash Scripting
+    Tools: Terraform, Jenkins, Prometheus",DevOps
+"Aarav - ML Engineer
+    Education: B.Sc in Data Science
+    Summary: Passionate about extracting insights from data using statistical methods.
+    Experience: 4 years of experience working as a ML Engineer.
+    Skills: Deep Learning, Statistics, Pandas, SQL, Scikit-learn, Matplotlib, TensorFlow
+    Tools: Tableau, Google Colab, Git",Data Science
+"Isha - Web Developer
+    Education: B.Com
+    Summary: Focused on writing clean, maintainable code for web platforms.
+    Experience: 2 years of experience working as a Web Developer.
+    Skills: PostgreSQL, Tailwind CSS, Bootstrap, Node.js, CSS, MongoDB, Redux
+    Tools: Docker, Git, Postman",Web Development
+"Kavya - Cloud Engineer
+    Education: B.Com
+    Summary: Skilled in container orchestration and cloud native architectures.
+    Experience: 0 years of experience working as a Cloud Engineer.
+    Skills: Terraform, Infrastructure as Code, Docker, Bash Scripting, Git, Azure, CI CD
+    Tools: Grafana, Jenkins, Terraform",DevOps
+"Isha - Web Developer
+    Education: B.Tech in Electronics
+    Summary: Enjoys creating seamless user experiences across devices.
+    Experience: 3 years of experience working as a Web Developer.
+    Skills: PostgreSQL, Bootstrap, CSS, Node.js, Next.js, REST API, React
+    Tools: Figma, Postman, Docker",Web Development
+"Neha - Cloud Engineer
+    Education: MBA in Human Resources
+    Summary: Experienced in automating deployment pipelines and infrastructure management.
+    Experience: 2 years of experience working as a Cloud Engineer.
+    Skills: Linux, Monitoring, Jenkins, CI CD, Docker, Ansible, Bash Scripting
+    Tools: Grafana, Jenkins, Prometheus",DevOps
+"Isha - Site Reliability Engineer
+    Education: B.E in Information Technology
+    Summary: Enjoys building CI CD pipelines that reduce manual effort.
+    Experience: 6 years of experience working as a Site Reliability Engineer.
+    Skills: Linux, Ansible, CI CD, Bash Scripting, Git, Infrastructure as Code, Jenkins
+    Tools: Jenkins, Prometheus, Terraform",DevOps
+"Kavya - Data Scientist
+    Education: B.E in Information Technology
+    Summary: Focused on solving business problems through data driven approaches.
+    Experience: 1 years of experience working as a Data Scientist.
+    Skills: Deep Learning, Pandas, SQL, Statistics, NLP, Python, NumPy
+    Tools: Google Colab, Tableau, Jupyter Notebook",Data Science
+"Aditya - CRM Developer
+    Education: MCA
+    Summary: Enjoys solving complex business logic problems within the Salesforce platform.
+    Experience: 6 years of experience working as a CRM Developer.
+    Skills: Process Builder, REST API, Triggers, Flows, Integration, Data Modeling, Validation Rules
+    Tools: Git, Workbench, VS Code",Salesforce Developer
+"Aditya - HR Executive
+    Education: MCA
+    Summary: Skilled in employee engagement and organizational development.
+    Experience: 6 years of experience working as a HR Executive.
+    Skills: Talent Acquisition, HRIS, Conflict Resolution, Onboarding, Performance Management, Labor Law, Recruitment
+    Tools: Workday, SAP SuccessFactors, Excel",HR
+"Arjun - Cloud Engineer
+    Education: M.Tech in Computer Engineering
+    Summary: Enjoys building CI CD pipelines that reduce manual effort.
+    Experience: 4 years of experience working as a Cloud Engineer.
+    Skills: Jenkins, Terraform, AWS, Bash Scripting, Docker, Infrastructure as Code, CI CD
+    Tools: Prometheus, Jenkins, Terraform",DevOps
+"Karan - Data Analyst
+    Education: B.E in Information Technology
+    Summary: Experienced in building predictive models and analyzing large datasets.
+    Experience: 5 years of experience working as a Data Analyst.
+    Skills: NLP, Data Visualization, NumPy, TensorFlow, Matplotlib, SQL, Scikit-learn
+    Tools: Tableau, Google Colab, Git",Data Science
+"Vikram - ML Engineer
+    Education: B.Tech in Electronics
+    Summary: Focused on solving business problems through data driven approaches.
+    Experience: 5 years of experience working as a ML Engineer.
+    Skills: NumPy, Machine Learning, Matplotlib, TensorFlow, Deep Learning, Scikit-learn, Pandas
+    Tools: AWS SageMaker, Jupyter Notebook, Git",Data Science
+"Pooja - AI Researcher
+    Education: B.Com
+    Summary: Experienced in building predictive models and analyzing large datasets.
+    Experience: 4 years of experience working as a AI Researcher.
+    Skills: Scikit-learn, TensorFlow, Data Visualization, NumPy, Power BI, Deep Learning, SQL
+    Tools: Jupyter Notebook, Git, Tableau",Data Science
+"Karan - Marketing Analyst
+    Education: MBA in Human Resources
+    Summary: Skilled in running paid campaigns and analyzing performance metrics.
+    Experience: 3 years of experience working as a Marketing Analyst.
+    Skills: Google Analytics, Google Ads, Copywriting, Brand Strategy, Marketing Automation, Content Marketing, PPC
+    Tools: Google Analytics, Mailchimp, SEMrush",Digital Marketing
+"Rahul - Backend Developer
+    Education: B.E in Information Technology
+    Summary: Enjoys creating seamless user experiences across devices.
+    Experience: 1 years of experience working as a Backend Developer.
+    Skills: CSS, Redux, React, GraphQL, Next.js, TypeScript, HTML
+    Tools: VS Code, Postman, Figma",Web Development
+"Rahul - Data Scientist
+    Education: B.E in Information Technology
+    Summary: Focused on solving business problems through data driven approaches.
+    Experience: 1 years of experience working as a Data Scientist.
+    Skills: Keras, NLP, Computer Vision, Matplotlib, Machine Learning, SQL, Data Visualization
+    Tools: Jupyter Notebook, AWS SageMaker, Tableau",Data Science
+"Sneha - Frontend Developer
+    Education: B.Sc in Data Science
+    Summary: Experienced with modern JavaScript frameworks and REST API integration.
+    Experience: 4 years of experience working as a Frontend Developer.
+    Skills: MongoDB, REST API, Express, Redux, Bootstrap, PostgreSQL, JavaScript
+    Tools: Docker, VS Code, Git",Web Development
+"Sameer - Frontend Developer
+    Education: M.Tech in Computer Engineering
+    Summary: Experienced with modern JavaScript frameworks and REST API integration.
+    Experience: 0 years of experience working as a Frontend Developer.
+    Skills: HTML, Tailwind CSS, React, PostgreSQL, Express, Node.js, Bootstrap
+    Tools: Docker, Figma, Git",Web Development
+"Divya - Marketing Analyst
+    Education: BCA
+    Summary: Experienced in driving organic growth through SEO and content strategy.
+    Experience: 1 years of experience working as a Marketing Analyst.
+    Skills: Copywriting, PPC, Social Media Marketing, Marketing Automation, Brand Strategy, A/B Testing, Content Marketing
+    Tools: Canva, Google Analytics, SEMrush",Digital Marketing
+"Rohan - Cloud Engineer
+    Education: B.Com
+    Summary: Experienced in automating deployment pipelines and infrastructure management.
+    Experience: 4 years of experience working as a Cloud Engineer.
+    Skills: Ansible, Jenkins, Monitoring, Docker, Bash Scripting, Terraform, Git
+    Tools: Kubernetes, Terraform, Grafana",DevOps
+"Pooja - Cloud Engineer
+    Education: M.Tech in Computer Engineering
+    Summary: Enjoys building CI CD pipelines that reduce manual effort.
+    Experience: 1 years of experience working as a Cloud Engineer.
+    Skills: Docker, Monitoring, Git, Kubernetes, Azure, Linux, Infrastructure as Code
+    Tools: Prometheus, Terraform, Grafana",DevOps
+"Priya - Full Stack Developer
+    Education: B.E in Information Technology
+    Summary: Enjoys creating seamless user experiences across devices.
+    Experience: 4 years of experience working as a Full Stack Developer.
+    Skills: Express, GraphQL, Redux, MongoDB, HTML, Node.js, TypeScript
+    Tools: Postman, VS Code, Figma",Web Development
+"Pooja - Marketing Analyst
+    Education: MBA in Human Resources
+    Summary: Experienced in driving organic growth through SEO and content strategy.
+    Experience: 3 years of experience working as a Marketing Analyst.
+    Skills: Social Media Marketing, Marketing Automation, Content Marketing, Google Ads, Brand Strategy, Email Marketing, A/B Testing
+    Tools: Mailchimp, Google Analytics, HubSpot",Digital Marketing
+"Aarav - Salesforce Developer
+    Education: B.Tech in Electronics
+    Summary: Enjoys solving complex business logic problems within the Salesforce platform.
+    Experience: 0 years of experience working as a Salesforce Developer.
+    Skills: Apex, Validation Rules, Process Builder, Flows, REST API, Integration, Data Modeling
+    Tools: Workbench, Git, VS Code",Salesforce Developer
+"Rohan - ML Engineer
+    Education: BCA
+    Summary: Skilled in developing machine learning pipelines from raw data to deployment.
+    Experience: 0 years of experience working as a ML Engineer.
+    Skills: NumPy, Deep Learning, Data Visualization, NLP, TensorFlow, SQL, Computer Vision
+    Tools: Jupyter Notebook, Tableau, AWS SageMaker",Data Science
+"Neha - Salesforce Developer
+    Education: MBA in Human Resources
+    Summary: Focused on optimizing business processes with Salesforce Flows.
+    Experience: 4 years of experience working as a Salesforce Developer.
+    Skills: Lightning Web Components, SOSL, Flows, Validation Rules, SOQL, Triggers, Salesforce Admin
+    Tools: SFDX, Git, Workbench",Salesforce Developer
+"Pooja - HR Executive
+    Education: BCA
+    Summary: Enjoys aligning HR practices with overall business goals.
+    Experience: 2 years of experience working as a HR Executive.
+    Skills: Training and Development, Onboarding, HRIS, Payroll, Conflict Resolution, Labor Law, Performance Management
+    Tools: Zoho People, LinkedIn Recruiter, Excel",HR
+"Sameer - Infrastructure Engineer
+    Education: B.Tech in Computer Science
+    Summary: Skilled in container orchestration and cloud native architectures.
+    Experience: 3 years of experience working as a Infrastructure Engineer.
+    Skills: Linux, Infrastructure as Code, Terraform, Docker, Git, Monitoring, AWS
+    Tools: Jenkins, Kubernetes, Prometheus",DevOps
+"Rahul - Data Scientist
+    Education: MBA in Human Resources
+    Summary: Passionate about extracting insights from data using statistical methods.
+    Experience: 6 years of experience working as a Data Scientist.
+    Skills: NumPy, Deep Learning, Machine Learning, TensorFlow, Statistics, Data Visualization, Scikit-learn
+    Tools: Tableau, Jupyter Notebook, AWS SageMaker",Data Science
+"Vikram - Backend Developer
+    Education: M.Tech in Computer Engineering
+    Summary: Skilled in building responsive and scalable web applications.
+    Experience: 2 years of experience working as a Backend Developer.
+    Skills: Redux, REST API, Express, Bootstrap, CSS, Next.js, PostgreSQL
+    Tools: Postman, VS Code, Docker",Web Development
+"Divya - Data Analyst
+    Education: B.E in Information Technology
+    Summary: Focused on solving business problems through data driven approaches.
+    Experience: 1 years of experience working as a Data Analyst.
+    Skills: Python, NLP, Data Visualization, Matplotlib, Keras, Scikit-learn, Pandas
+    Tools: Jupyter Notebook, Git, AWS SageMaker",Data Science
+"Divya - Data Analyst
+    Education: MCA
+    Summary: Focused on solving business problems through data driven approaches.
+    Experience: 1 years of experience working as a Data Analyst.
+    Skills: Deep Learning, Power BI, NLP, Python, Statistics, Pandas, Computer Vision
+    Tools: AWS SageMaker, Tableau, Jupyter Notebook",Data Science
+"Arjun - Site Reliability Engineer
+    Education: B.Com
+    Summary: Experienced in automating deployment pipelines and infrastructure management.
+    Experience: 0 years of experience working as a Site Reliability Engineer.
+    Skills: Jenkins, Linux, Terraform, CI CD, Kubernetes, Ansible, Azure
+    Tools: Terraform, Jenkins, Prometheus",DevOps
+"Sameer - Content Strategist
+    Education: B.Tech in Electronics
+    Summary: Skilled in running paid campaigns and analyzing performance metrics.
+    Experience: 6 years of experience working as a Content Strategist.
+    Skills: Google Ads, Copywriting, Content Marketing, Marketing Automation, Brand Strategy, PPC, Email Marketing
+    Tools: Mailchimp, HubSpot, Google Analytics",Digital Marketing
+"Rahul - Data Scientist
+    Education: B.Com
+    Summary: Experienced in building predictive models and analyzing large datasets.
+    Experience: 0 years of experience working as a Data Scientist.
+    Skills: Matplotlib, Machine Learning, Pandas, Data Visualization, TensorFlow, SQL, Keras
+    Tools: Git, Google Colab, Tableau",Data Science
+"Aarav - Infrastructure Engineer
+    Education: B.Sc in Data Science
+    Summary: Focused on improving system reliability and deployment speed.
+    Experience: 4 years of experience working as a Infrastructure Engineer.
+    Skills: Terraform, Linux, Bash Scripting, Azure, Docker, Git, AWS
+    Tools: Prometheus, Terraform, Jenkins",DevOps
+"Ananya - Data Analyst
+    Education: M.Tech in Computer Engineering
+    Summary: Focused on solving business problems through data driven approaches.
+    Experience: 1 years of experience working as a Data Analyst.
+    Skills: Pandas, Statistics, Scikit-learn, TensorFlow, Power BI, SQL, Computer Vision
+    Tools: AWS SageMaker, Jupyter Notebook, Tableau",Data Science
+"Aditya - Frontend Developer
+    Education: BCA
+    Summary: Skilled in building responsive and scalable web applications.
+    Experience: 0 years of experience working as a Frontend Developer.
+    Skills: Express, CSS, Bootstrap, Redux, MongoDB, Node.js, TypeScript
+    Tools: Figma, Git, Docker",Web Development
+"Ananya - Talent Acquisition Specialist
+    Education: BCA
+    Summary: Focused on building positive workplace culture and retention strategies.
+    Experience: 5 years of experience working as a Talent Acquisition Specialist.
+    Skills: HRIS, Performance Management, Employee Engagement, Conflict Resolution, Labor Law, Training and Development, Talent Acquisition
+    Tools: LinkedIn Recruiter, Workday, Zoho People",HR
+"Aditya - Talent Acquisition Specialist
+    Education: B.E in Information Technology
+    Summary: Enjoys aligning HR practices with overall business goals.
+    Experience: 0 years of experience working as a Talent Acquisition Specialist.
+    Skills: Payroll, HRIS, Onboarding, Talent Acquisition, Training and Development, Labor Law, Conflict Resolution
+    Tools: Workday, Excel, SAP SuccessFactors",HR
+"Arjun - Data Scientist
+    Education: B.Com
+    Summary: Passionate about extracting insights from data using statistical methods.
+    Experience: 2 years of experience working as a Data Scientist.
+    Skills: Scikit-learn, Power BI, Deep Learning, Keras, TensorFlow, Matplotlib, SQL
+    Tools: Jupyter Notebook, Google Colab, AWS SageMaker",Data Science
+"Arjun - HR Executive
+    Education: B.Tech in Electronics
+    Summary: Experienced in managing end to end recruitment cycles.
+    Experience: 0 years of experience working as a HR Executive.
+    Skills: Training and Development, Onboarding, Recruitment, HRIS, Talent Acquisition, Payroll, Conflict Resolution
+    Tools: Excel, LinkedIn Recruiter, Zoho People",HR
+"Sneha - Salesforce Administrator
+    Education: B.Sc in Data Science
+    Summary: Skilled in designing scalable CRM data models and automation.
+    Experience: 4 years of experience working as a Salesforce Administrator.
+    Skills: Integration, Process Builder, Flows, Triggers, REST API, Visualforce, Apex
+    Tools: Salesforce CLI, Git, SFDX",Salesforce Developer
+"Sameer - AI Researcher
+    Education: B.Tech in Electronics
+    Summary: Experienced in building predictive models and analyzing large datasets.
+    Experience: 1 years of experience working as a AI Researcher.
+    Skills: Pandas, Matplotlib, NLP, NumPy, Data Visualization, Python, Keras
+    Tools: Git, Google Colab, AWS SageMaker",Data Science
+"Karan - ML Engineer
+    Education: B.Tech in Electronics
+    Summary: Skilled in developing machine learning pipelines from raw data to deployment.
+    Experience: 6 years of experience working as a ML Engineer.
+    Skills: NLP, SQL, Machine Learning, Power BI, Computer Vision, Keras, Scikit-learn
+    Tools: Google Colab, AWS SageMaker, Jupyter Notebook",Data Science
+"Divya - Infrastructure Engineer
+    Education: MCA
+    Summary: Skilled in container orchestration and cloud native architectures.
+    Experience: 4 years of experience working as a Infrastructure Engineer.
+    Skills: Ansible, Linux, Terraform, Git, Infrastructure as Code, Monitoring, Jenkins
+    Tools: Kubernetes, Grafana, Prometheus",DevOps
+"Priya - Web Developer
+    Education: B.Sc in Data Science
+    Summary: Focused on writing clean, maintainable code for web platforms.
+    Experience: 5 years of experience working as a Web Developer.
+    Skills: TypeScript, REST API, Bootstrap, JavaScript, HTML, GraphQL, CSS
+    Tools: Postman, VS Code, Figma",Web Development
+"Karan - Data Scientist
+    Education: B.E in Information Technology
+    Summary: Focused on solving business problems through data driven approaches.
+    Experience: 3 years of experience working as a Data Scientist.
+    Skills: Scikit-learn, NumPy, Computer Vision, NLP, Data Visualization, Deep Learning, Python
+    Tools: Git, Google Colab, Jupyter Notebook",Data Science
+"Isha - Frontend Developer
+    Education: MCA
+    Summary: Enjoys creating seamless user experiences across devices.
+    Experience: 5 years of experience working as a Frontend Developer.
+    Skills: JavaScript, Next.js, Node.js, HTML, GraphQL, Tailwind CSS, CSS
+    Tools: Postman, Figma, Git",Web Development
+"Isha - Cloud Engineer
+    Education: B.Tech in Electronics
+    Summary: Experienced in automating deployment pipelines and infrastructure management.
+    Experience: 1 years of experience working as a Cloud Engineer.
+    Skills: Monitoring, Docker, Kubernetes, Git, Terraform, Infrastructure as Code, AWS
+    Tools: Jenkins, Prometheus, Kubernetes",DevOps
+"Rohan - Full Stack Developer
+    Education: B.Sc in Data Science
+    Summary: Skilled in building responsive and scalable web applications.
+    Experience: 5 years of experience working as a Full Stack Developer.
+    Skills: Express, CSS, Next.js, Redux, PostgreSQL, JavaScript, TypeScript
+    Tools: VS Code, Postman, Git",Web Development
+"Isha - Web Developer
+    Education: B.Tech in Computer Science
+    Summary: Enjoys creating seamless user experiences across devices.
+    Experience: 1 years of experience working as a Web Developer.
+    Skills: Express, Redux, Next.js, React, REST API, TypeScript, Node.js
+    Tools: Docker, Git, Postman",Web Development
+"Vikram - People Operations
+    Education: B.Com
+    Summary: Focused on building positive workplace culture and retention strategies.
+    Experience: 1 years of experience working as a People Operations.
+    Skills: Recruitment, Labor Law, Payroll, Training and Development, Talent Acquisition, Performance Management, Employee Engagement
+    Tools: SAP SuccessFactors, Workday, Zoho People",HR
+"Sneha - Infrastructure Engineer
+    Education: M.Tech in Computer Engineering
+    Summary: Enjoys building CI CD pipelines that reduce manual effort.
+    Experience: 3 years of experience working as a Infrastructure Engineer.
+    Skills: Ansible, CI CD, Git, Jenkins, AWS, Azure, Monitoring
+    Tools: Kubernetes, Terraform, Grafana",DevOps
+"Rahul - Full Stack Developer
+    Education: MCA
+    Summary: Focused on writing clean, maintainable code for web platforms.
+    Experience: 3 years of experience working as a Full Stack Developer.
+    Skills: HTML, MongoDB, PostgreSQL, TypeScript, Bootstrap, React, Express
+    Tools: Figma, Postman, VS Code",Web Development
+"Karan - Digital Marketing Executive
+    Education: MCA
+    Summary: Focused on building brand presence across digital channels.
+    Experience: 0 years of experience working as a Digital Marketing Executive.
+    Skills: Social Media Marketing, A/B Testing, Email Marketing, Marketing Automation, Google Analytics, Google Ads, PPC
+    Tools: Canva, SEMrush, Google Analytics",Digital Marketing
+"Sneha - Content Strategist
+    Education: B.Tech in Computer Science
+    Summary: Enjoys crafting data driven marketing campaigns that convert.
+    Experience: 5 years of experience working as a Content Strategist.
+    Skills: Google Ads, SEO, Google Analytics, Copywriting, PPC, Social Media Marketing, Marketing Automation
+    Tools: Google Analytics, SEMrush, Mailchimp",Digital Marketing
+"Priya - People Operations
+    Education: B.Sc in Data Science
+    Summary: Enjoys aligning HR practices with overall business goals.
+    Experience: 0 years of experience working as a People Operations.
+    Skills: HRIS, Employee Engagement, Recruitment, Talent Acquisition, Training and Development, Conflict Resolution, Performance Management
+    Tools: LinkedIn Recruiter, Zoho People, Workday",HR
+"Priya - People Operations
+    Education: B.Tech in Electronics
+    Summary: Enjoys aligning HR practices with overall business goals.
+    Experience: 0 years of experience working as a People Operations.
+    Skills: Payroll, Recruitment, HRIS, Labor Law, Employee Engagement, Conflict Resolution, Training and Development
+    Tools: LinkedIn Recruiter, Zoho People, Workday",HR
+"Divya - Salesforce Developer
+    Education: B.E in Information Technology
+    Summary: Skilled in designing scalable CRM data models and automation.
+    Experience: 5 years of experience working as a Salesforce Developer.
+    Skills: Triggers, Flows, Validation Rules, Salesforce Admin, SOSL, Integration, SOQL
+    Tools: Git, VS Code, SFDX",Salesforce Developer
+"Arjun - DevOps Engineer
+    Education: BCA
+    Summary: Experienced in automating deployment pipelines and infrastructure management.
+    Experience: 1 years of experience working as a DevOps Engineer.
+    Skills: Infrastructure as Code, AWS, Linux, Ansible, Terraform, Monitoring, Kubernetes
+    Tools: Grafana, Kubernetes, Terraform",DevOps
+"Rahul - Web Developer
+    Education: B.Sc in Data Science
+    Summary: Experienced with modern JavaScript frameworks and REST API integration.
+    Experience: 5 years of experience working as a Web Developer.
+    Skills: CSS, HTML, Node.js, MongoDB, TypeScript, Next.js, React
+    Tools: Git, Postman, Docker",Web Development
+"Vikram - SEO Specialist
+    Education: M.Tech in Computer Engineering
+    Summary: Focused on building brand presence across digital channels.
+    Experience: 1 years of experience working as a SEO Specialist.
+    Skills: Google Analytics, Copywriting, Marketing Automation, Brand Strategy, SEO, Social Media Marketing, Email Marketing
+    Tools: Mailchimp, HubSpot, Canva",Digital Marketing
+"Ananya - ML Engineer
+    Education: M.Tech in Computer Engineering
+    Summary: Experienced in building predictive models and analyzing large datasets.
+    Experience: 2 years of experience working as a ML Engineer.
+    Skills: Data Visualization, Machine Learning, Pandas, Scikit-learn, Computer Vision, Deep Learning, Statistics
+    Tools: Google Colab, AWS SageMaker, Tableau",Data Science
+"Aditya - Salesforce Consultant
+    Education: BCA
+    Summary: Enjoys solving complex business logic problems within the Salesforce platform.
+    Experience: 2 years of experience working as a Salesforce Consultant.
+    Skills: Triggers, Visualforce, REST API, Integration, SOQL, Flows, Process Builder
+    Tools: Workbench, SFDX, Git",Salesforce Developer
+"Ananya - Salesforce Developer
+    Education: B.Tech in Computer Science
+    Summary: Focused on optimizing business processes with Salesforce Flows.
+    Experience: 2 years of experience working as a Salesforce Developer.
+    Skills: Salesforce Admin, REST API, Process Builder, Visualforce, Data Modeling, Integration, Validation Rules
+    Tools: SFDX, Workbench, Git",Salesforce Developer
+"Sameer - Marketing Analyst
+    Education: M.Tech in Computer Engineering
+    Summary: Enjoys crafting data driven marketing campaigns that convert.
+    Experience: 2 years of experience working as a Marketing Analyst.
+    Skills: Social Media Marketing, Google Analytics, SEO, Content Marketing, Copywriting, Email Marketing, PPC
+    Tools: SEMrush, Google Analytics, Canva",Digital Marketing
+"Vikram - Salesforce Administrator
+    Education: B.Tech in Electronics
+    Summary: Experienced in building custom Salesforce solutions using Apex and LWC.
+    Experience: 5 years of experience working as a Salesforce Administrator.
+    Skills: Data Modeling, Salesforce Admin, SOSL, Validation Rules, Flows, Lightning Web Components, Visualforce
+    Tools: Git, Workbench, VS Code",Salesforce Developer
+"Pooja - CRM Developer
+    Education: MBA in Human Resources
+    Summary: Focused on optimizing business processes with Salesforce Flows.
+    Experience: 0 years of experience working as a CRM Developer.
+    Skills: SOQL, Data Modeling, Flows, Lightning Web Components, Apex, Triggers, Visualforce
+    Tools: Git, Salesforce CLI, Workbench",Salesforce Developer
+"Isha - Frontend Developer
+    Education: B.Sc in Data Science
+    Summary: Enjoys creating seamless user experiences across devices.
+    Experience: 6 years of experience working as a Frontend Developer.
+    Skills: REST API, Bootstrap, GraphQL, TypeScript, JavaScript, Express, Next.js
+    Tools: Postman, Docker, Git",Web Development
+"Sneha - Salesforce Administrator
+    Education: B.Tech in Electronics
+    Summary: Experienced in building custom Salesforce solutions using Apex and LWC.
+    Experience: 4 years of experience working as a Salesforce Administrator.
+    Skills: Apex, Validation Rules, SOSL, Data Modeling, Salesforce Admin, Triggers, REST API
+    Tools: SFDX, Workbench, VS Code",Salesforce Developer
+"Sameer - Full Stack Developer
+    Education: B.E in Information Technology
+    Summary: Experienced with modern JavaScript frameworks and REST API integration.
+    Experience: 0 years of experience working as a Full Stack Developer.
+    Skills: CSS, MongoDB, Express, Tailwind CSS, Bootstrap, Next.js, JavaScript
+    Tools: Git, Docker, Postman",Web Development
+"Aditya - Talent Acquisition Specialist
+    Education: B.Tech in Computer Science
+    Summary: Focused on building positive workplace culture and retention strategies.
+    Experience: 1 years of experience working as a Talent Acquisition Specialist.
+    Skills: Recruitment, Talent Acquisition, HRIS, Conflict Resolution, Performance Management, Onboarding, Labor Law
+    Tools: Workday, SAP SuccessFactors, Excel",HR
+"Neha - Backend Developer
+    Education: M.Tech in Computer Engineering
+    Summary: Focused on writing clean, maintainable code for web platforms.
+    Experience: 0 years of experience working as a Backend Developer.
+    Skills: Next.js, React, PostgreSQL, Tailwind CSS, REST API, Express, Redux
+    Tools: Postman, Figma, Git",Web Development
+"Karan - Marketing Analyst
+    Education: M.Tech in Computer Engineering
+    Summary: Focused on building brand presence across digital channels.
+    Experience: 2 years of experience working as a Marketing Analyst.
+    Skills: Marketing Automation, Copywriting, Content Marketing, Social Media Marketing, Google Analytics, Google Ads, Email Marketing
+    Tools: Canva, SEMrush, Google Analytics",Digital Marketing
+"Vikram - SEO Specialist
+    Education: B.Sc in Data Science
+    Summary: Experienced in driving organic growth through SEO and content strategy.
+    Experience: 1 years of experience working as a SEO Specialist.
+    Skills: Email Marketing, PPC, Google Analytics, Google Ads, SEO, Copywriting, Social Media Marketing
+    Tools: HubSpot, Mailchimp, SEMrush",Digital Marketing
+"Aditya - Backend Developer
+    Education: B.E in Information Technology
+    Summary: Enjoys creating seamless user experiences across devices.
+    Experience: 3 years of experience working as a Backend Developer.
+    Skills: PostgreSQL, Next.js, Node.js, Redux, MongoDB, CSS, JavaScript
+    Tools: VS Code, Figma, Git",Web Development
+"Kavya - SEO Specialist
+    Education: BCA
+    Summary: Experienced in driving organic growth through SEO and content strategy.
+    Experience: 5 years of experience working as a SEO Specialist.
+    Skills: Social Media Marketing, Content Marketing, Marketing Automation, Google Ads, Google Analytics, Email Marketing, Brand Strategy
+    Tools: Google Analytics, Canva, SEMrush",Digital Marketing
+"Divya - Salesforce Consultant
+    Education: B.Tech in Computer Science
+    Summary: Enjoys solving complex business logic problems within the Salesforce platform.
+    Experience: 3 years of experience working as a Salesforce Consultant.
+    Skills: REST API, Flows, Apex, Visualforce, Data Modeling, Validation Rules, Triggers
+    Tools: SFDX, VS Code, Git",Salesforce Developer
+"Rahul - SEO Specialist
+    Education: BCA
+    Summary: Enjoys crafting data driven marketing campaigns that convert.
+    Experience: 4 years of experience working as a SEO Specialist.
+    Skills: Brand Strategy, A/B Testing, Google Ads, Social Media Marketing, Marketing Automation, PPC, Copywriting
+    Tools: Google Analytics, Canva, HubSpot",Digital Marketing
+"Divya - Salesforce Administrator
+    Education: MBA in Human Resources
+    Summary: Skilled in designing scalable CRM data models and automation.
+    Experience: 5 years of experience working as a Salesforce Administrator.
+    Skills: SOSL, Apex, Integration, Triggers, Process Builder, Flows, Salesforce Admin
+    Tools: Workbench, SFDX, Git",Salesforce Developer
+"Sneha - AI Researcher
+    Education: MBA in Human Resources
+    Summary: Skilled in developing machine learning pipelines from raw data to deployment.
+    Experience: 1 years of experience working as a AI Researcher.
+    Skills: Matplotlib, Python, Power BI, Keras, Computer Vision, TensorFlow, NLP
+    Tools: Tableau, AWS SageMaker, Jupyter Notebook",Data Science
+"Sneha - People Operations
+    Education: B.Com
+    Summary: Skilled in employee engagement and organizational development.
+    Experience: 4 years of experience working as a People Operations.
+    Skills: Talent Acquisition, Recruitment, Labor Law, Performance Management, Employee Engagement, Conflict Resolution, HRIS
+    Tools: LinkedIn Recruiter, SAP SuccessFactors, Excel",HR
+"Neha - Cloud Engineer
+    Education: BCA
+    Summary: Enjoys building CI CD pipelines that reduce manual effort.
+    Experience: 4 years of experience working as a Cloud Engineer.
+    Skills: Kubernetes, Terraform, Linux, Infrastructure as Code, AWS, Ansible, Bash Scripting
+    Tools: Jenkins, Terraform, Kubernetes",DevOps
+"Priya - Salesforce Consultant
+    Education: B.E in Information Technology
+    Summary: Enjoys solving complex business logic problems within the Salesforce platform.
+    Experience: 4 years of experience working as a Salesforce Consultant.
+    Skills: Flows, Validation Rules, Triggers, Lightning Web Components, Process Builder, Salesforce Admin, Apex
+    Tools: Salesforce CLI, SFDX, Git",Salesforce Developer
+"Karan - Web Developer
+    Education: B.Com
+    Summary: Skilled in building responsive and scalable web applications.
+    Experience: 6 years of experience working as a Web Developer.
+    Skills: PostgreSQL, CSS, HTML, Node.js, React, JavaScript, Bootstrap
+    Tools: Figma, Docker, VS Code",Web Development
+"Aditya - HR Manager
+    Education: BCA
+    Summary: Focused on building positive workplace culture and retention strategies.
+    Experience: 2 years of experience working as a HR Manager.
+    Skills: Performance Management, Training and Development, Employee Engagement, Onboarding, Labor Law, Conflict Resolution, Recruitment
+    Tools: LinkedIn Recruiter, Zoho People, Excel",HR
+"Rohan - Marketing Analyst
+    Education: B.Sc in Data Science
+    Summary: Focused on building brand presence across digital channels.
+    Experience: 5 years of experience working as a Marketing Analyst.
+    Skills: Email Marketing, Copywriting, A/B Testing, PPC, Google Ads, SEO, Marketing Automation
+    Tools: SEMrush, Mailchimp, Google Analytics",Digital Marketing
+"Divya - DevOps Engineer
+    Education: M.Tech in Computer Engineering
+    Summary: Enjoys building CI CD pipelines that reduce manual effort.
+    Experience: 5 years of experience working as a DevOps Engineer.
+    Skills: Terraform, Monitoring, Azure, Linux, Docker, Kubernetes, AWS
+    Tools: Terraform, Prometheus, Grafana",DevOps
+"Rahul - Marketing Analyst
+    Education: MCA
+    Summary: Enjoys crafting data driven marketing campaigns that convert.
+    Experience: 3 years of experience working as a Marketing Analyst.
+    Skills: Social Media Marketing, Google Analytics, Marketing Automation, Copywriting, Email Marketing, SEO, A/B Testing
+    Tools: Google Analytics, Mailchimp, Canva",Digital Marketing
+"Rahul - HR Executive
+    Education: B.Sc in Data Science
+    Summary: Enjoys aligning HR practices with overall business goals.
+    Experience: 5 years of experience working as a HR Executive.
+    Skills: HRIS, Payroll, Labor Law, Onboarding, Performance Management, Talent Acquisition, Training and Development
+    Tools: LinkedIn Recruiter, Workday, Excel",HR
+"Pooja - Digital Marketing Executive
+    Education: B.Tech in Electronics
+    Summary: Focused on building brand presence across digital channels.
+    Experience: 1 years of experience working as a Digital Marketing Executive.
+    Skills: PPC, Social Media Marketing, Copywriting, A/B Testing, Content Marketing, Marketing Automation, Brand Strategy
+    Tools: HubSpot, Google Analytics, Mailchimp",Digital Marketing
+"Karan - Content Strategist
+    Education: B.Tech in Computer Science
+    Summary: Enjoys crafting data driven marketing campaigns that convert.
+    Experience: 5 years of experience working as a Content Strategist.
+    Skills: Marketing Automation, Copywriting, Email Marketing, A/B Testing, Google Ads, Brand Strategy, PPC
+    Tools: Canva, Mailchimp, SEMrush",Digital Marketing
+"Karan - Digital Marketing Executive
+    Education: MBA in Human Resources
+    Summary: Enjoys crafting data driven marketing campaigns that convert.
+    Experience: 5 years of experience working as a Digital Marketing Executive.
+    Skills: Social Media Marketing, Google Analytics, Copywriting, Brand Strategy, PPC, A/B Testing, Google Ads
+    Tools: Google Analytics, HubSpot, SEMrush",Digital Marketing
+"Aditya - Cloud Engineer
+    Education: B.Tech in Electronics
+    Summary: Focused on improving system reliability and deployment speed.
+    Experience: 2 years of experience working as a Cloud Engineer.
+    Skills: Jenkins, Bash Scripting, Git, Ansible, Linux, Monitoring, CI CD
+    Tools: Kubernetes, Grafana, Terraform",DevOps
+"Vikram - ML Engineer
+    Education: B.Tech in Computer Science
+    Summary: Experienced in building predictive models and analyzing large datasets.
+    Experience: 1 years of experience working as a ML Engineer.
+    Skills: Scikit-learn, Deep Learning, SQL, Pandas, Power BI, Machine Learning, Matplotlib
+    Tools: AWS SageMaker, Git, Google Colab",Data Science
+"Neha - Salesforce Administrator
+    Education: M.Tech in Computer Engineering
+    Summary: Skilled in designing scalable CRM data models and automation.
+    Experience: 0 years of experience working as a Salesforce Administrator.
+    Skills: Data Modeling, Visualforce, Validation Rules, Lightning Web Components, Salesforce Admin, Process Builder, Flows
+    Tools: Git, Workbench, Salesforce CLI",Salesforce Developer
+"Kavya - Backend Developer
+    Education: MCA
+    Summary: Focused on writing clean, maintainable code for web platforms.
+    Experience: 2 years of experience working as a Backend Developer.
+    Skills: REST API, CSS, Next.js, HTML, JavaScript, PostgreSQL, MongoDB
+    Tools: Docker, Figma, VS Code",Web Development
+"Sneha - Marketing Analyst
+    Education: BCA
+    Summary: Focused on building brand presence across digital channels.
+    Experience: 4 years of experience working as a Marketing Analyst.
+    Skills: Google Analytics, A/B Testing, Copywriting, Email Marketing, Content Marketing, SEO, Social Media Marketing
+    Tools: Google Analytics, Mailchimp, HubSpot",Digital Marketing
+"Vikram - Salesforce Administrator
+    Education: B.Tech in Electronics
+    Summary: Focused on optimizing business processes with Salesforce Flows.
+    Experience: 0 years of experience working as a Salesforce Administrator.
+    Skills: Visualforce, Integration, REST API, Lightning Web Components, Flows, Validation Rules, Triggers
+    Tools: SFDX, VS Code, Git",Salesforce Developer
+"Rohan - Talent Acquisition Specialist
+    Education: BCA
+    Summary: Skilled in employee engagement and organizational development.
+    Experience: 0 years of experience working as a Talent Acquisition Specialist.
+    Skills: Performance Management, Conflict Resolution, HRIS, Payroll, Labor Law, Training and Development, Talent Acquisition
+    Tools: Zoho People, Workday, SAP SuccessFactors",HR
+"Rohan - People Operations
+    Education: B.Sc in Data Science
+    Summary: Experienced in managing end to end recruitment cycles.
+    Experience: 4 years of experience working as a People Operations.
+    Skills: Conflict Resolution, Labor Law, Performance Management, Employee Engagement, Recruitment, Onboarding, Talent Acquisition
+    Tools: SAP SuccessFactors, Excel, LinkedIn Recruiter",HR
+"Vikram - Data Analyst
+    Education: B.E in Information Technology
+    Summary: Passionate about extracting insights from data using statistical methods.
+    Experience: 0 years of experience working as a Data Analyst.
+    Skills: Scikit-learn, NumPy, Data Visualization, Pandas, Power BI, Python, Machine Learning
+    Tools: AWS SageMaker, Git, Google Colab",Data Science
+"Karan - Full Stack Developer
+    Education: M.Tech in Computer Engineering
+    Summary: Enjoys creating seamless user experiences across devices.
+    Experience: 5 years of experience working as a Full Stack Developer.
+    Skills: JavaScript, TypeScript, Next.js, CSS, Node.js, Bootstrap, MongoDB
+    Tools: Postman, Git, Figma",Web Development
+"Aditya - Salesforce Administrator
+    Education: B.E in Information Technology
+    Summary: Skilled in designing scalable CRM data models and automation.
+    Experience: 6 years of experience working as a Salesforce Administrator.
+    Skills: Triggers, Visualforce, Process Builder, Apex, Flows, REST API, Data Modeling
+    Tools: SFDX, VS Code, Workbench",Salesforce Developer
+"Sameer - Content Strategist
+    Education: BCA
+    Summary: Focused on building brand presence across digital channels.
+    Experience: 6 years of experience working as a Content Strategist.
+    Skills: Google Analytics, PPC, Brand Strategy, A/B Testing, Email Marketing, Google Ads, Copywriting
+    Tools: Canva, SEMrush, HubSpot",Digital Marketing
+"Priya - Data Analyst
+    Education: MCA
+    Summary: Skilled in developing machine learning pipelines from raw data to deployment.
+    Experience: 2 years of experience working as a Data Analyst.
+    Skills: Pandas, Scikit-learn, SQL, NLP, Keras, Power BI, Deep Learning
+    Tools: AWS SageMaker, Git, Jupyter Notebook",Data Science
+"Aarav - SEO Specialist
+    Education: MCA
+    Summary: Experienced in driving organic growth through SEO and content strategy.
+    Experience: 2 years of experience working as a SEO Specialist.
+    Skills: Google Analytics, A/B Testing, Email Marketing, Content Marketing, Copywriting, Marketing Automation, Google Ads
+    Tools: Mailchimp, HubSpot, Canva",Digital Marketing
+"Arjun - SEO Specialist
+    Education: BCA
+    Summary: Enjoys crafting data driven marketing campaigns that convert.
+    Experience: 2 years of experience working as a SEO Specialist.
+    Skills: Google Analytics, Google Ads, Content Marketing, PPC, A/B Testing, Email Marketing, Copywriting
+    Tools: Mailchimp, HubSpot, Canva",Digital Marketing
+"Kavya - Backend Developer
+    Education: B.Tech in Electronics
+    Summary: Enjoys creating seamless user experiences across devices.
+    Experience: 5 years of experience working as a Backend Developer.
+    Skills: Node.js, React, Tailwind CSS, CSS, Express, JavaScript, REST API
+    Tools: Postman, Git, VS Code",Web Development
+"Vikram - Web Developer
+    Education: B.Tech in Electronics
+    Summary: Enjoys creating seamless user experiences across devices.
+    Experience: 3 years of experience working as a Web Developer.
+    Skills: GraphQL, PostgreSQL, Next.js, Tailwind CSS, HTML, JavaScript, Bootstrap
+    Tools: Git, Postman, Docker",Web Development
+"Kavya - CRM Developer
+    Education: B.Sc in Data Science
+    Summary: Focused on optimizing business processes with Salesforce Flows.
+    Experience: 1 years of experience working as a CRM Developer.
+    Skills: Triggers, Visualforce, Apex, Integration, SOSL, SOQL, REST API
+    Tools: Salesforce CLI, Git, SFDX",Salesforce Developer
+"Rahul - Content Strategist
+    Education: B.Com
+    Summary: Enjoys crafting data driven marketing campaigns that convert.
+    Experience: 2 years of experience working as a Content Strategist.
+    Skills: PPC, SEO, Brand Strategy, Email Marketing, Marketing Automation, Copywriting, A/B Testing
+    Tools: SEMrush, Mailchimp, Google Analytics",Digital Marketing
+"Aarav - Salesforce Administrator
+    Education: B.E in Information Technology
+    Summary: Enjoys solving complex business logic problems within the Salesforce platform.
+    Experience: 0 years of experience working as a Salesforce Administrator.
+    Skills: Visualforce, REST API, Triggers, Integration, Lightning Web Components, Apex, Process Builder
+    Tools: SFDX, Git, Workbench",Salesforce Developer
+"Karan - HR Executive
+    Education: B.Com
+    Summary: Focused on building positive workplace culture and retention strategies.
+    Experience: 4 years of experience working as a HR Executive.
+    Skills: Performance Management, Conflict Resolution, Labor Law, Employee Engagement, HRIS, Recruitment, Onboarding
+    Tools: Excel, SAP SuccessFactors, LinkedIn Recruiter",HR
+"Rahul - ML Engineer
+    Education: B.Tech in Electronics
+    Summary: Experienced in building predictive models and analyzing large datasets.
+    Experience: 4 years of experience working as a ML Engineer.
+    Skills: Power BI, Statistics, TensorFlow, Matplotlib, Data Visualization, SQL, Scikit-learn
+    Tools: Google Colab, Tableau, Jupyter Notebook",Data Science
+"Vikram - Digital Marketing Executive
+    Education: B.Sc in Data Science
+    Summary: Enjoys crafting data driven marketing campaigns that convert.
+    Experience: 4 years of experience working as a Digital Marketing Executive.
+    Skills: Google Analytics, SEO, Content Marketing, Email Marketing, Marketing Automation, Brand Strategy, Social Media Marketing
+    Tools: SEMrush, Google Analytics, HubSpot",Digital Marketing
+"Aarav - Full Stack Developer
+    Education: MBA in Human Resources
+    Summary: Enjoys creating seamless user experiences across devices.
+    Experience: 0 years of experience working as a Full Stack Developer.
+    Skills: GraphQL, Next.js, Express, CSS, MongoDB, PostgreSQL, React
+    Tools: Docker, Figma, Postman",Web Development
+"Kavya - Full Stack Developer
+    Education: BCA
+    Summary: Skilled in building responsive and scalable web applications.
+    Experience: 0 years of experience working as a Full Stack Developer.
+    Skills: REST API, CSS, JavaScript, React, Redux, MongoDB, Bootstrap
+    Tools: Postman, VS Code, Git",Web Development
+"Karan - AI Researcher
+    Education: B.Tech in Electronics
+    Summary: Skilled in developing machine learning pipelines from raw data to deployment.
+    Experience: 6 years of experience working as a AI Researcher.
+    Skills: Computer Vision, Deep Learning, SQL, NLP, Data Visualization, Machine Learning, Statistics
+    Tools: AWS SageMaker, Google Colab, Tableau",Data Science
+"Rohan - SEO Specialist
+    Education: B.Sc in Data Science
+    Summary: Enjoys crafting data driven marketing campaigns that convert.
+    Experience: 1 years of experience working as a SEO Specialist.
+    Skills: Copywriting, SEO, Brand Strategy, Social Media Marketing, Email Marketing, Content Marketing, Google Analytics
+    Tools: HubSpot, Canva, Mailchimp",Digital Marketing
+"Sameer - Salesforce Consultant
+    Education: MCA
+    Summary: Experienced in building custom Salesforce solutions using Apex and LWC.
+    Experience: 1 years of experience working as a Salesforce Consultant.
+    Skills: REST API, Validation Rules, Process Builder, SOQL, Triggers, Lightning Web Components, Salesforce Admin
+    Tools: Workbench, Git, Salesforce CLI",Salesforce Developer
+"Arjun - Site Reliability Engineer
+    Education: B.E in Information Technology
+    Summary: Skilled in container orchestration and cloud native architectures.
+    Experience: 1 years of experience working as a Site Reliability Engineer.
+    Skills: AWS, Infrastructure as Code, Ansible, Kubernetes, Monitoring, Git, Terraform
+    Tools: Prometheus, Terraform, Kubernetes",DevOps
+"Karan - Talent Acquisition Specialist
+    Education: MCA
+    Summary: Focused on building positive workplace culture and retention strategies.
+    Experience: 5 years of experience working as a Talent Acquisition Specialist.
+    Skills: Labor Law, HRIS, Employee Engagement, Onboarding, Conflict Resolution, Performance Management, Payroll
+    Tools: Excel, SAP SuccessFactors, LinkedIn Recruiter",HR
+"Sneha - CRM Developer
+    Education: B.Sc in Data Science
+    Summary: Skilled in designing scalable CRM data models and automation.
+    Experience: 2 years of experience working as a CRM Developer.
+    Skills: Salesforce Admin, Triggers, Visualforce, Validation Rules, Process Builder, SOQL, Integration
+    Tools: VS Code, Git, Workbench",Salesforce Developer
+"Aditya - People Operations
+    Education: B.E in Information Technology
+    Summary: Experienced in managing end to end recruitment cycles.
+    Experience: 2 years of experience working as a People Operations.
+    Skills: Recruitment, Training and Development, Payroll, HRIS, Conflict Resolution, Onboarding, Talent Acquisition
+    Tools: Excel, Zoho People, LinkedIn Recruiter",HR
+"Rohan - HR Manager
+    Education: B.E in Information Technology
+    Summary: Focused on building positive workplace culture and retention strategies.
+    Experience: 0 years of experience working as a HR Manager.
+    Skills: Onboarding, Employee Engagement, Talent Acquisition, Payroll, Conflict Resolution, Training and Development, Performance Management
+    Tools: Workday, Excel, Zoho People",HR
+"Rahul - Cloud Engineer
+    Education: M.Tech in Computer Engineering
+    Summary: Focused on improving system reliability and deployment speed.
+    Experience: 2 years of experience working as a Cloud Engineer.
+    Skills: Infrastructure as Code, Kubernetes, AWS, Bash Scripting, Terraform, Ansible, Linux
+    Tools: Kubernetes, Grafana, Terraform",DevOps
+"Isha - Salesforce Consultant
+    Education: BCA
+    Summary: Focused on optimizing business processes with Salesforce Flows.
+    Experience: 0 years of experience working as a Salesforce Consultant.
+    Skills: Data Modeling, Validation Rules, REST API, Salesforce Admin, SOSL, Triggers, Process Builder
+    Tools: Salesforce CLI, Git, SFDX",Salesforce Developer
+"Divya - Frontend Developer
+    Education: B.E in Information Technology
+    Summary: Enjoys creating seamless user experiences across devices.
+    Experience: 0 years of experience working as a Frontend Developer.
+    Skills: REST API, Tailwind CSS, Express, Bootstrap, TypeScript, CSS, PostgreSQL
+    Tools: Figma, Git, Postman",Web Development
+"Priya - Frontend Developer
+    Education: MBA in Human Resources
+    Summary: Focused on writing clean, maintainable code for web platforms.
+    Experience: 2 years of experience working as a Frontend Developer.
+    Skills: Tailwind CSS, REST API, Bootstrap, GraphQL, JavaScript, TypeScript, PostgreSQL
+    Tools: Git, Postman, Docker",Web Development
+"Vikram - Salesforce Administrator
+    Education: B.E in Information Technology
+    Summary: Enjoys solving complex business logic problems within the Salesforce platform.
+    Experience: 4 years of experience working as a Salesforce Administrator.
+    Skills: Process Builder, Data Modeling, Triggers, Lightning Web Components, Integration, Apex, Visualforce
+    Tools: Workbench, SFDX, Salesforce CLI",Salesforce Developer
+"Kavya - HR Executive
+    Education: BCA
+    Summary: Skilled in employee engagement and organizational development.
+    Experience: 6 years of experience working as a HR Executive.
+    Skills: Payroll, HRIS, Training and Development, Conflict Resolution, Talent Acquisition, Recruitment, Performance Management
+    Tools: SAP SuccessFactors, LinkedIn Recruiter, Workday",HR
+"Isha - Web Developer
+    Education: M.Tech in Computer Engineering
+    Summary: Focused on writing clean, maintainable code for web platforms.
+    Experience: 2 years of experience working as a Web Developer.
+    Skills: Bootstrap, GraphQL, PostgreSQL, Tailwind CSS, REST API, TypeScript, Node.js
+    Tools: Docker, VS Code, Git",Web Development
+"Isha - AI Researcher
+    Education: BCA
+    Summary: Skilled in developing machine learning pipelines from raw data to deployment.
+    Experience: 4 years of experience working as a AI Researcher.
+    Skills: NumPy, Scikit-learn, Computer Vision, Keras, Pandas, Statistics, Machine Learning
+    Tools: Jupyter Notebook, Tableau, Google Colab",Data Science
+"Divya - Frontend Developer
+    Education: B.E in Information Technology
+    Summary: Experienced with modern JavaScript frameworks and REST API integration.
+    Experience: 3 years of experience working as a Frontend Developer.
+    Skills: MongoDB, REST API, React, PostgreSQL, Express, GraphQL, Next.js
+    Tools: Docker, VS Code, Git",Web Development
+"Sameer - Cloud Engineer
+    Education: B.Com
+    Summary: Enjoys building CI CD pipelines that reduce manual effort.
+    Experience: 0 years of experience working as a Cloud Engineer.
+    Skills: Git, Docker, Linux, AWS, Azure, Infrastructure as Code, Kubernetes
+    Tools: Grafana, Terraform, Kubernetes",DevOps
+"Divya - Data Analyst
+    Education: B.Tech in Electronics
+    Summary: Skilled in developing machine learning pipelines from raw data to deployment.
+    Experience: 3 years of experience working as a Data Analyst.
+    Skills: Power BI, Python, TensorFlow, NLP, Computer Vision, SQL, Deep Learning
+    Tools: Google Colab, AWS SageMaker, Tableau",Data Science
+"Rohan - Cloud Engineer
+    Education: B.Tech in Computer Science
+    Summary: Enjoys building CI CD pipelines that reduce manual effort.
+    Experience: 4 years of experience working as a Cloud Engineer.
+    Skills: Terraform, Azure, Docker, AWS, Bash Scripting, Jenkins, CI CD
+    Tools: Jenkins, Prometheus, Grafana",DevOps
+"Sneha - Full Stack Developer
+    Education: MBA in Human Resources
+    Summary: Skilled in building responsive and scalable web applications.
+    Experience: 5 years of experience working as a Full Stack Developer.
+    Skills: Express, Bootstrap, PostgreSQL, Redux, JavaScript, REST API, TypeScript
+    Tools: Git, Figma, VS Code",Web Development
+"Rohan - SEO Specialist
+    Education: MBA in Human Resources
+    Summary: Enjoys crafting data driven marketing campaigns that convert.
+    Experience: 2 years of experience working as a SEO Specialist.
+    Skills: Google Ads, A/B Testing, Brand Strategy, Marketing Automation, Email Marketing, SEO, Google Analytics
+    Tools: HubSpot, Google Analytics, Canva",Digital Marketing
+"Aarav - Full Stack Developer
+    Education: B.Tech in Computer Science
+    Summary: Experienced with modern JavaScript frameworks and REST API integration.
+    Experience: 5 years of experience working as a Full Stack Developer.
+    Skills: Node.js, Next.js, Tailwind CSS, PostgreSQL, Express, Redux, HTML
+    Tools: Git, Figma, Postman",Web Development
+"Pooja - Frontend Developer
+    Education: B.Tech in Computer Science
+    Summary: Focused on writing clean, maintainable code for web platforms.
+    Experience: 1 years of experience working as a Frontend Developer.
+    Skills: REST API, TypeScript, Redux, Tailwind CSS, PostgreSQL, Node.js, Bootstrap
+    Tools: VS Code, Figma, Git",Web Development
+"Sameer - Salesforce Administrator
+    Education: B.E in Information Technology
+    Summary: Enjoys solving complex business logic problems within the Salesforce platform.
+    Experience: 5 years of experience working as a Salesforce Administrator.
+    Skills: Lightning Web Components, SOQL, Validation Rules, Apex, Integration, SOSL, REST API
+    Tools: SFDX, Git, Workbench",Salesforce Developer
+"Priya - Content Strategist
+    Education: B.E in Information Technology
+    Summary: Skilled in running paid campaigns and analyzing performance metrics.
+    Experience: 6 years of experience working as a Content Strategist.
+    Skills: SEO, Email Marketing, PPC, Google Ads, Brand Strategy, Social Media Marketing, Marketing Automation
+    Tools: SEMrush, Mailchimp, Canva",Digital Marketing
+"Aditya - DevOps Engineer
+    Education: M.Tech in Computer Engineering
+    Summary: Enjoys building CI CD pipelines that reduce manual effort.
+    Experience: 0 years of experience working as a DevOps Engineer.
+    Skills: Kubernetes, Ansible, CI CD, Azure, Git, AWS, Infrastructure as Code
+    Tools: Grafana, Terraform, Jenkins",DevOps
+"Sneha - HR Manager
+    Education: B.Tech in Electronics
+    Summary: Focused on building positive workplace culture and retention strategies.
+    Experience: 3 years of experience working as a HR Manager.
+    Skills: Conflict Resolution, Performance Management, Training and Development, HRIS, Employee Engagement, Labor Law, Talent Acquisition
+    Tools: Workday, SAP SuccessFactors, Zoho People",HR
+"Arjun - Frontend Developer
+    Education: MBA in Human Resources
+    Summary: Skilled in building responsive and scalable web applications.
+    Experience: 2 years of experience working as a Frontend Developer.
+    Skills: CSS, Next.js, Bootstrap, React, MongoDB, Redux, REST API
+    Tools: Postman, Git, Docker",Web Development
+"Aarav - Marketing Analyst
+    Education: B.Tech in Computer Science
+    Summary: Focused on building brand presence across digital channels.
+    Experience: 5 years of experience working as a Marketing Analyst.
+    Skills: Copywriting, SEO, Google Analytics, Content Marketing, Marketing Automation, Email Marketing, Google Ads
+    Tools: SEMrush, Google Analytics, Mailchimp",Digital Marketing
+"Rohan - Frontend Developer
+    Education: MCA
+    Summary: Enjoys creating seamless user experiences across devices.
+    Experience: 5 years of experience working as a Frontend Developer.
+    Skills: HTML, Redux, MongoDB, Express, Node.js, PostgreSQL, Next.js
+    Tools: VS Code, Postman, Figma",Web Development
+"Ananya - Salesforce Administrator
+    Education: M.Tech in Computer Engineering
+    Summary: Experienced in building custom Salesforce solutions using Apex and LWC.
+    Experience: 5 years of experience working as a Salesforce Administrator.
+    Skills: REST API, Validation Rules, Apex, Lightning Web Components, Visualforce, Process Builder, SOSL
+    Tools: Workbench, Git, VS Code",Salesforce Developer
+"Divya - Salesforce Consultant
+    Education: B.Tech in Computer Science
+    Summary: Skilled in designing scalable CRM data models and automation.
+    Experience: 0 years of experience working as a Salesforce Consultant.
+    Skills: SOSL, Flows, Lightning Web Components, Integration, REST API, SOQL, Salesforce Admin
+    Tools: Salesforce CLI, SFDX, Git",Salesforce Developer
+"Pooja - Talent Acquisition Specialist
+    Education: B.Sc in Data Science
+    Summary: Enjoys aligning HR practices with overall business goals.
+    Experience: 4 years of experience working as a Talent Acquisition Specialist.
+    Skills: Labor Law, Performance Management, Payroll, Employee Engagement, Recruitment, HRIS, Training and Development
+    Tools: SAP SuccessFactors, LinkedIn Recruiter, Workday",HR
+"Sameer - HR Manager
+    Education: BCA
+    Summary: Experienced in managing end to end recruitment cycles.
+    Experience: 0 years of experience working as a HR Manager.
+    Skills: Employee Engagement, Talent Acquisition, HRIS, Performance Management, Conflict Resolution, Labor Law, Training and Development
+    Tools: Excel, Zoho People, Workday",HR
+"Rohan - HR Manager
+    Education: BCA
+    Summary: Skilled in employee engagement and organizational development.
+    Experience: 1 years of experience working as a HR Manager.
+    Skills: Onboarding, Conflict Resolution, Labor Law, Employee Engagement, Payroll, Talent Acquisition, Performance Management
+    Tools: Zoho People, SAP SuccessFactors, Workday",HR
+"Ananya - SEO Specialist
+    Education: B.Tech in Computer Science
+    Summary: Focused on building brand presence across digital channels.
+    Experience: 1 years of experience working as a SEO Specialist.
+    Skills: Social Media Marketing, SEO, Content Marketing, Google Ads, Copywriting, A/B Testing, PPC
+    Tools: HubSpot, Canva, Mailchimp",Digital Marketing
+"Karan - People Operations
+    Education: B.Com
+    Summary: Experienced in managing end to end recruitment cycles.
+    Experience: 6 years of experience working as a People Operations.
+    Skills: Conflict Resolution, Talent Acquisition, Recruitment, Labor Law, Payroll, HRIS, Training and Development
+    Tools: LinkedIn Recruiter, SAP SuccessFactors, Excel",HR
+"Pooja - SEO Specialist
+    Education: B.Sc in Data Science
+    Summary: Focused on building brand presence across digital channels.
+    Experience: 6 years of experience working as a SEO Specialist.
+    Skills: Email Marketing, Google Ads, PPC, Social Media Marketing, Google Analytics, SEO, Content Marketing
+    Tools: HubSpot, SEMrush, Canva",Digital Marketing
+"Sameer - Cloud Engineer
+    Education: M.Tech in Computer Engineering
+    Summary: Focused on improving system reliability and deployment speed.
+    Experience: 3 years of experience working as a Cloud Engineer.
+    Skills: CI CD, Git, Monitoring, Linux, Kubernetes, Ansible, AWS
+    Tools: Kubernetes, Jenkins, Terraform",DevOps
+"Vikram - Full Stack Developer
+    Education: BCA
+    Summary: Skilled in building responsive and scalable web applications.
+    Experience: 2 years of experience working as a Full Stack Developer.
+    Skills: GraphQL, Redux, Express, Node.js, CSS, Tailwind CSS, MongoDB
+    Tools: Docker, Figma, Git",Web Development
+"Kavya - People Operations
+    Education: MBA in Human Resources
+    Summary: Experienced in managing end to end recruitment cycles.
+    Experience: 6 years of experience working as a People Operations.
+    Skills: Talent Acquisition, HRIS, Employee Engagement, Payroll, Conflict Resolution, Recruitment, Onboarding
+    Tools: LinkedIn Recruiter, Zoho People, SAP SuccessFactors",HR
+"Divya - CRM Developer
+    Education: B.Tech in Electronics
+    Summary: Skilled in designing scalable CRM data models and automation.
+    Experience: 6 years of experience working as a CRM Developer.
+    Skills: Validation Rules, Salesforce Admin, Lightning Web Components, Apex, REST API, Integration, SOQL
+    Tools: SFDX, VS Code, Git",Salesforce Developer
+"Sneha - Site Reliability Engineer
+    Education: B.Tech in Electronics
+    Summary: Skilled in container orchestration and cloud native architectures.
+    Experience: 0 years of experience working as a Site Reliability Engineer.
+    Skills: Terraform, Infrastructure as Code, Azure, Ansible, Docker, Jenkins, CI CD
+    Tools: Grafana, Kubernetes, Prometheus",DevOps
+"Karan - Salesforce Administrator
+    Education: B.E in Information Technology
+    Summary: Experienced in building custom Salesforce solutions using Apex and LWC.
+    Experience: 5 years of experience working as a Salesforce Administrator.
+    Skills: Integration, REST API, SOQL, Salesforce Admin, Triggers, SOSL, Process Builder
+    Tools: SFDX, Git, Salesforce CLI",Salesforce Developer
+"Sameer - Frontend Developer
+    Education: MBA in Human Resources
+    Summary: Skilled in building responsive and scalable web applications.
+    Experience: 3 years of experience working as a Frontend Developer.
+    Skills: React, Tailwind CSS, Redux, Express, Next.js, MongoDB, HTML
+    Tools: Figma, Git, Postman",Web Development
+"Arjun - DevOps Engineer
+    Education: MBA in Human Resources
+    Summary: Focused on improving system reliability and deployment speed.
+    Experience: 2 years of experience working as a DevOps Engineer.
+    Skills: Bash Scripting, Monitoring, Jenkins, Git, Infrastructure as Code, Linux, Terraform
+    Tools: Jenkins, Prometheus, Kubernetes",DevOps
+"Pooja - HR Executive
+    Education: BCA
+    Summary: Skilled in employee engagement and organizational development.
+    Experience: 4 years of experience working as a HR Executive.
+    Skills: Recruitment, Training and Development, Employee Engagement, Onboarding, HRIS, Payroll, Performance Management
+    Tools: SAP SuccessFactors, Workday, LinkedIn Recruiter",HR
+"Vikram - HR Manager
+    Education: B.Com
+    Summary: Enjoys aligning HR practices with overall business goals.
+    Experience: 2 years of experience working as a HR Manager.
+    Skills: HRIS, Performance Management, Payroll, Labor Law, Conflict Resolution, Talent Acquisition, Training and Development
+    Tools: Zoho People, SAP SuccessFactors, Workday",HR
+"Divya - Cloud Engineer
+    Education: B.Tech in Computer Science
+    Summary: Experienced in automating deployment pipelines and infrastructure management.
+    Experience: 4 years of experience working as a Cloud Engineer.
+    Skills: Azure, Infrastructure as Code, Ansible, Monitoring, Linux, Kubernetes, CI CD
+    Tools: Grafana, Terraform, Kubernetes",DevOps
+"Pooja - Talent Acquisition Specialist
+    Education: MBA in Human Resources
+    Summary: Enjoys aligning HR practices with overall business goals.
+    Experience: 2 years of experience working as a Talent Acquisition Specialist.
+    Skills: Recruitment, Employee Engagement, Labor Law, HRIS, Onboarding, Conflict Resolution, Training and Development
+    Tools: LinkedIn Recruiter, SAP SuccessFactors, Workday",HR
+"Ananya - SEO Specialist
+    Education: BCA
+    Summary: Enjoys crafting data driven marketing campaigns that convert.
+    Experience: 5 years of experience working as a SEO Specialist.
+    Skills: Google Analytics, Copywriting, Brand Strategy, SEO, A/B Testing, Content Marketing, Google Ads
+    Tools: Mailchimp, Google Analytics, SEMrush",Digital Marketing
+"Priya - Cloud Engineer
+    Education: MBA in Human Resources
+    Summary: Experienced in automating deployment pipelines and infrastructure management.
+    Experience: 4 years of experience working as a Cloud Engineer.
+    Skills: Ansible, Infrastructure as Code, Terraform, Jenkins, Azure, CI CD, Bash Scripting
+    Tools: Grafana, Kubernetes, Terraform",DevOps
+"Isha - Content Strategist
+    Education: MCA
+    Summary: Enjoys crafting data driven marketing campaigns that convert.
+    Experience: 5 years of experience working as a Content Strategist.
+    Skills: Google Ads, A/B Testing, Content Marketing, Google Analytics, Brand Strategy, Copywriting, Marketing Automation
+    Tools: Mailchimp, Canva, HubSpot",Digital Marketing
+"Kavya - DevOps Engineer
+    Education: B.E in Information Technology
+    Summary: Enjoys building CI CD pipelines that reduce manual effort.
+    Experience: 0 years of experience working as a DevOps Engineer.
+    Skills: Kubernetes, Azure, Ansible, Monitoring, Jenkins, AWS, Terraform
+    Tools: Terraform, Kubernetes, Grafana",DevOps
+"Rohan - Web Developer
+    Education: B.Tech in Electronics
+    Summary: Focused on writing clean, maintainable code for web platforms.
+    Experience: 1 years of experience working as a Web Developer.
+    Skills: HTML, Express, Node.js, JavaScript, React, GraphQL, REST API
+    Tools: Git, Figma, VS Code",Web Development
+"Pooja - Salesforce Administrator
+    Education: MBA in Human Resources
+    Summary: Enjoys solving complex business logic problems within the Salesforce platform.
+    Experience: 3 years of experience working as a Salesforce Administrator.
+    Skills: SOQL, Process Builder, REST API, Apex, Data Modeling, Integration, Visualforce
+    Tools: VS Code, Workbench, Git",Salesforce Developer
+"Divya - HR Executive
+    Education: M.Tech in Computer Engineering
+    Summary: Skilled in employee engagement and organizational development.
+    Experience: 5 years of experience working as a HR Executive.
+    Skills: Employee Engagement, Onboarding, Conflict Resolution, Labor Law, Training and Development, Talent Acquisition, Payroll
+    Tools: Workday, Zoho People, LinkedIn Recruiter",HR
+"Arjun - Content Strategist
+    Education: B.Com
+    Summary: Focused on building brand presence across digital channels.
+    Experience: 2 years of experience working as a Content Strategist.
+    Skills: Brand Strategy, Copywriting, Marketing Automation, PPC, Google Ads, A/B Testing, SEO
+    Tools: SEMrush, Canva, Mailchimp",Digital Marketing
+"Ananya - Talent Acquisition Specialist
+    Education: MCA
+    Summary: Focused on building positive workplace culture and retention strategies.
+    Experience: 0 years of experience working as a Talent Acquisition Specialist.
+    Skills: HRIS, Payroll, Training and Development, Employee Engagement, Conflict Resolution, Talent Acquisition, Labor Law
+    Tools: Excel, Zoho People, LinkedIn Recruiter",HR
+"Isha - Infrastructure Engineer
+    Education: B.Sc in Data Science
+    Summary: Experienced in automating deployment pipelines and infrastructure management.
+    Experience: 0 years of experience working as a Infrastructure Engineer.
+    Skills: Jenkins, Kubernetes, Monitoring, Bash Scripting, Terraform, Infrastructure as Code, Docker
+    Tools: Prometheus, Jenkins, Grafana",DevOps
+"Priya - Marketing Analyst
+    Education: B.Com
+    Summary: Experienced in driving organic growth through SEO and content strategy.
+    Experience: 0 years of experience working as a Marketing Analyst.
+    Skills: Copywriting, Google Analytics, PPC, Content Marketing, Social Media Marketing, SEO, Email Marketing
+    Tools: HubSpot, Mailchimp, Canva",Digital Marketing
+"Pooja - Salesforce Developer
+    Education: BCA
+    Summary: Experienced in building custom Salesforce solutions using Apex and LWC.
+    Experience: 0 years of experience working as a Salesforce Developer.
+    Skills: Validation Rules, REST API, Visualforce, Flows, Lightning Web Components, SOSL, Integration
+    Tools: SFDX, Git, Workbench",Salesforce Developer
+"Neha - Content Strategist
+    Education: MCA
+    Summary: Focused on building brand presence across digital channels.
+    Experience: 3 years of experience working as a Content Strategist.
+    Skills: Google Ads, A/B Testing, Copywriting, Brand Strategy, SEO, Marketing Automation, Google Analytics
+    Tools: Google Analytics, SEMrush, Canva",Digital Marketing
+"Karan - Salesforce Administrator
+    Education: BCA
+    Summary: Enjoys solving complex business logic problems within the Salesforce platform.
+    Experience: 1 years of experience working as a Salesforce Administrator.
+    Skills: Lightning Web Components, REST API, SOSL, Integration, Salesforce Admin, Validation Rules, Flows
+    Tools: Git, VS Code, SFDX",Salesforce Developer
+"Priya - Frontend Developer
+    Education: B.Tech in Electronics
+    Summary: Experienced with modern JavaScript frameworks and REST API integration.
+    Experience: 1 years of experience working as a Frontend Developer.
+    Skills: Node.js, JavaScript, GraphQL, Express, React, Next.js, Bootstrap
+    Tools: Postman, VS Code, Git",Web Development
+"Pooja - Salesforce Developer
+    Education: B.E in Information Technology
+    Summary: Skilled in designing scalable CRM data models and automation.
+    Experience: 0 years of experience working as a Salesforce Developer.
+    Skills: REST API, Validation Rules, Triggers, SOQL, Apex, Visualforce, Salesforce Admin
+    Tools: Salesforce CLI, Git, VS Code",Salesforce Developer
+"Priya - Talent Acquisition Specialist
+    Education: B.E in Information Technology
+    Summary: Experienced in managing end to end recruitment cycles.
+    Experience: 5 years of experience working as a Talent Acquisition Specialist.
+    Skills: HRIS, Labor Law, Conflict Resolution, Talent Acquisition, Performance Management, Onboarding, Recruitment
+    Tools: Zoho People, LinkedIn Recruiter, Excel",HR
+"Neha - Salesforce Administrator
+    Education: B.Com
+    Summary: Focused on optimizing business processes with Salesforce Flows.
+    Experience: 4 years of experience working as a Salesforce Administrator.
+    Skills: Integration, Salesforce Admin, SOSL, Process Builder, REST API, SOQL, Apex
+    Tools: Git, VS Code, Workbench",Salesforce Developer
+"Neha - Web Developer
+    Education: B.Sc in Data Science
+    Summary: Focused on writing clean, maintainable code for web platforms.
+    Experience: 6 years of experience working as a Web Developer.
+    Skills: Redux, TypeScript, REST API, Tailwind CSS, Node.js, MongoDB, Bootstrap
+    Tools: Figma, Docker, VS Code",Web Development
+"Neha - Backend Developer
+    Education: M.Tech in Computer Engineering
+    Summary: Skilled in building responsive and scalable web applications.
+    Experience: 4 years of experience working as a Backend Developer.
+    Skills: HTML, React, MongoDB, Redux, TypeScript, REST API, CSS
+    Tools: VS Code, Docker, Postman",Web Development
+"Aarav - Digital Marketing Executive
+    Education: MBA in Human Resources
+    Summary: Enjoys crafting data driven marketing campaigns that convert.
+    Experience: 3 years of experience working as a Digital Marketing Executive.
+    Skills: Brand Strategy, PPC, Google Ads, Copywriting, Content Marketing, Marketing Automation, A/B Testing
+    Tools: Google Analytics, Canva, Mailchimp",Digital Marketing
+"Arjun - CRM Developer
+    Education: B.Tech in Electronics
+    Summary: Enjoys solving complex business logic problems within the Salesforce platform.
+    Experience: 4 years of experience working as a CRM Developer.
+    Skills: Visualforce, Data Modeling, Validation Rules, Lightning Web Components, Process Builder, SOQL, Salesforce Admin
+    Tools: VS Code, Salesforce CLI, Workbench",Salesforce Developer
+"Rohan - Digital Marketing Executive
+    Education: B.Tech in Computer Science
+    Summary: Skilled in running paid campaigns and analyzing performance metrics.
+    Experience: 0 years of experience working as a Digital Marketing Executive.
+    Skills: Brand Strategy, Content Marketing, Email Marketing, SEO, A/B Testing, Google Analytics, Marketing Automation
+    Tools: Mailchimp, HubSpot, SEMrush",Digital Marketing
+"Sameer - SEO Specialist
+    Education: B.Sc in Data Science
+    Summary: Experienced in driving organic growth through SEO and content strategy.
+    Experience: 1 years of experience working as a SEO Specialist.
+    Skills: Copywriting, Email Marketing, Social Media Marketing, Content Marketing, Google Ads, PPC, Marketing Automation
+    Tools: Canva, Google Analytics, Mailchimp",Digital Marketing
+"Aditya - Frontend Developer
+    Education: B.E in Information Technology
+    Summary: Focused on writing clean, maintainable code for web platforms.
+    Experience: 0 years of experience working as a Frontend Developer.
+    Skills: Redux, Node.js, GraphQL, REST API, TypeScript, MongoDB, JavaScript
+    Tools: Docker, Postman, Git",Web Development
+"Rohan - HR Executive
+    Education: M.Tech in Computer Engineering
+    Summary: Skilled in employee engagement and organizational development.
+    Experience: 6 years of experience working as a HR Executive.
+    Skills: Talent Acquisition, Performance Management, Labor Law, Employee Engagement, Recruitment, HRIS, Onboarding
+    Tools: Workday, Excel, SAP SuccessFactors",HR
+"Neha - Marketing Analyst
+    Education: M.Tech in Computer Engineering
+    Summary: Skilled in running paid campaigns and analyzing performance metrics.
+    Experience: 1 years of experience working as a Marketing Analyst.
+    Skills: Social Media Marketing, Google Ads, Content Marketing, Copywriting, SEO, Email Marketing, Google Analytics
+    Tools: Mailchimp, SEMrush, Canva",Digital Marketing
+"Rohan - Full Stack Developer
+    Education: B.Com
+    Summary: Enjoys creating seamless user experiences across devices.
+    Experience: 4 years of experience working as a Full Stack Developer.
+    Skills: HTML, PostgreSQL, Express, Node.js, CSS, Redux, Bootstrap
+    Tools: Docker, Figma, Postman",Web Development
+"Pooja - Content Strategist
+    Education: B.Com
+    Summary: Enjoys crafting data driven marketing campaigns that convert.
+    Experience: 5 years of experience working as a Content Strategist.
+    Skills: Copywriting, Email Marketing, A/B Testing, Marketing Automation, Google Ads, Google Analytics, Brand Strategy
+    Tools: SEMrush, HubSpot, Mailchimp",Digital Marketing
+"Neha - HR Manager
+    Education: B.Tech in Computer Science
+    Summary: Skilled in employee engagement and organizational development.
+    Experience: 5 years of experience working as a HR Manager.
+    Skills: Onboarding, Recruitment, Labor Law, Performance Management, Conflict Resolution, Employee Engagement, Talent Acquisition
+    Tools: Excel, SAP SuccessFactors, LinkedIn Recruiter",HR
+"Isha - Backend Developer
+    Education: BCA
+    Summary: Experienced with modern JavaScript frameworks and REST API integration.
+    Experience: 6 years of experience working as a Backend Developer.
+    Skills: CSS, React, Tailwind CSS, JavaScript, GraphQL, REST API, HTML
+    Tools: Postman, Figma, Git",Web Development
+"Aarav - Content Strategist
+    Education: BCA
+    Summary: Focused on building brand presence across digital channels.
+    Experience: 2 years of experience working as a Content Strategist.
+    Skills: A/B Testing, Email Marketing, Social Media Marketing, Brand Strategy, PPC, SEO, Content Marketing
+    Tools: HubSpot, Google Analytics, Mailchimp",Digital Marketing
+"Divya - ML Engineer
+    Education: B.Com
+    Summary: Passionate about extracting insights from data using statistical methods.
+    Experience: 6 years of experience working as a ML Engineer.
+    Skills: Python, TensorFlow, Machine Learning, Keras, Scikit-learn, Deep Learning, NLP
+    Tools: Tableau, AWS SageMaker, Google Colab",Data Science
+"Rohan - Cloud Engineer
+    Education: M.Tech in Computer Engineering
+    Summary: Skilled in container orchestration and cloud native architectures.
+    Experience: 3 years of experience working as a Cloud Engineer.
+    Skills: Bash Scripting, AWS, Git, Monitoring, Docker, Kubernetes, Infrastructure as Code
+    Tools: Kubernetes, Grafana, Terraform",DevOps
+"Aditya - Data Analyst
+    Education: BCA
+    Summary: Experienced in building predictive models and analyzing large datasets.
+    Experience: 4 years of experience working as a Data Analyst.
+    Skills: Computer Vision, Machine Learning, Data Visualization, Python, Statistics, Matplotlib, Deep Learning
+    Tools: AWS SageMaker, Jupyter Notebook, Git",Data Science
+"Sneha - HR Executive
+    Education: M.Tech in Computer Engineering
+    Summary: Experienced in managing end to end recruitment cycles.
+    Experience: 1 years of experience working as a HR Executive.
+    Skills: Onboarding, Talent Acquisition, Employee Engagement, Performance Management, Training and Development, Payroll, HRIS
+    Tools: Excel, Zoho People, SAP SuccessFactors",HR
+"Divya - Full Stack Developer
+    Education: B.Tech in Computer Science
+    Summary: Focused on writing clean, maintainable code for web platforms.
+    Experience: 3 years of experience working as a Full Stack Developer.
+    Skills: React, REST API, GraphQL, PostgreSQL, Express, CSS, Redux
+    Tools: Figma, Postman, VS Code",Web Development
+"Priya - Talent Acquisition Specialist
+    Education: M.Tech in Computer Engineering
+    Summary: Enjoys aligning HR practices with overall business goals.
+    Experience: 5 years of experience working as a Talent Acquisition Specialist.
+    Skills: Conflict Resolution, Labor Law, Talent Acquisition, Recruitment, Training and Development, Payroll, Employee Engagement
+    Tools: SAP SuccessFactors, Zoho People, Workday",HR
+"Arjun - CRM Developer
+    Education: MCA
+    Summary: Skilled in designing scalable CRM data models and automation.
+    Experience: 2 years of experience working as a CRM Developer.
+    Skills: Validation Rules, Data Modeling, Lightning Web Components, Process Builder, Triggers, Apex, Salesforce Admin
+    Tools: Git, SFDX, VS Code",Salesforce Developer
+"Aditya - Full Stack Developer
+    Education: B.Sc in Data Science
+    Summary: Experienced with modern JavaScript frameworks and REST API integration.
+    Experience: 0 years of experience working as a Full Stack Developer.
+    Skills: TypeScript, GraphQL, Redux, MongoDB, Next.js, Bootstrap, Express
+    Tools: VS Code, Docker, Postman",Web Development
+"Kavya - Data Scientist
+    Education: B.Tech in Electronics
+    Summary: Passionate about extracting insights from data using statistical methods.
+    Experience: 4 years of experience working as a Data Scientist.
+    Skills: NumPy, Statistics, Deep Learning, Data Visualization, Matplotlib, TensorFlow, NLP
+    Tools: Git, AWS SageMaker, Jupyter Notebook",Data Science
+"Vikram - AI Researcher
+    Education: MBA in Human Resources
+    Summary: Experienced in building predictive models and analyzing large datasets.
+    Experience: 6 years of experience working as a AI Researcher.
+    Skills: TensorFlow, Data Visualization, Statistics, Computer Vision, SQL, Keras, Pandas
+    Tools: Google Colab, Tableau, Jupyter Notebook",Data Science
+"Karan - ML Engineer
+    Education: MBA in Human Resources
+    Summary: Passionate about extracting insights from data using statistical methods.
+    Experience: 0 years of experience working as a ML Engineer.
+    Skills: Matplotlib, Machine Learning, Python, NumPy, Keras, Power BI, Scikit-learn
+    Tools: Tableau, Google Colab, Git",Data Science
+"Sameer - Salesforce Developer
+    Education: B.Sc in Data Science
+    Summary: Experienced in building custom Salesforce solutions using Apex and LWC.
+    Experience: 6 years of experience working as a Salesforce Developer.
+    Skills: Visualforce, Salesforce Admin, SOSL, Process Builder, REST API, Apex, Lightning Web Components
+    Tools: Workbench, Salesforce CLI, VS Code",Salesforce Developer
+"Aditya - Backend Developer
+    Education: MBA in Human Resources
+    Summary: Enjoys creating seamless user experiences across devices.
+    Experience: 1 years of experience working as a Backend Developer.
+    Skills: Bootstrap, REST API, GraphQL, Node.js, Tailwind CSS, HTML, CSS
+    Tools: Docker, Figma, VS Code",Web Development
+"Arjun - Marketing Analyst
+    Education: B.Tech in Electronics
+    Summary: Experienced in driving organic growth through SEO and content strategy.
+    Experience: 5 years of experience working as a Marketing Analyst.
+    Skills: Social Media Marketing, PPC, Email Marketing, Brand Strategy, Google Ads, Marketing Automation, Content Marketing
+    Tools: Google Analytics, HubSpot, Mailchimp",Digital Marketing
+"Ananya - DevOps Engineer
+    Education: B.Sc in Data Science
+    Summary: Enjoys building CI CD pipelines that reduce manual effort.
+    Experience: 4 years of experience working as a DevOps Engineer.
+    Skills: CI CD, Terraform, Infrastructure as Code, Kubernetes, Ansible, Linux, Docker
+    Tools: Prometheus, Kubernetes, Jenkins",DevOps
+"Rohan - Salesforce Administrator
+    Education: B.Tech in Electronics
+    Summary: Focused on optimizing business processes with Salesforce Flows.
+    Experience: 0 years of experience working as a Salesforce Administrator.
+    Skills: Validation Rules, Data Modeling, Apex, Flows, SOSL, Process Builder, Triggers
+    Tools: Git, Salesforce CLI, Workbench",Salesforce Developer
+"Vikram - Backend Developer
+    Education: B.Com
+    Summary: Experienced with modern JavaScript frameworks and REST API integration.
+    Experience: 6 years of experience working as a Backend Developer.
+    Skills: GraphQL, CSS, Express, Bootstrap, Tailwind CSS, PostgreSQL, Node.js
+    Tools: Figma, Git, Docker",Web Development
+"Kavya - Data Analyst
+    Education: MBA in Human Resources
+    Summary: Focused on solving business problems through data driven approaches.
+    Experience: 1 years of experience working as a Data Analyst.
+    Skills: Scikit-learn, Keras, Computer Vision, TensorFlow, Power BI, NLP, SQL
+    Tools: Git, Jupyter Notebook, Tableau",Data Science
+"Rohan - HR Manager
+    Education: B.E in Information Technology
+    Summary: Experienced in managing end to end recruitment cycles.
+    Experience: 0 years of experience working as a HR Manager.
+    Skills: Onboarding, Employee Engagement, Talent Acquisition, Conflict Resolution, Training and Development, Recruitment, Payroll
+    Tools: Workday, LinkedIn Recruiter, SAP SuccessFactors",HR
+"Aarav - Infrastructure Engineer
+    Education: B.Sc in Data Science
+    Summary: Skilled in container orchestration and cloud native architectures.
+    Experience: 4 years of experience working as a Infrastructure Engineer.
+    Skills: Bash Scripting, Monitoring, Ansible, Git, Terraform, Infrastructure as Code, Docker
+    Tools: Grafana, Jenkins, Prometheus",DevOps
+"Aarav - Digital Marketing Executive
+    Education: B.Sc in Data Science
+    Summary: Enjoys crafting data driven marketing campaigns that convert.
+    Experience: 3 years of experience working as a Digital Marketing Executive.
+    Skills: Marketing Automation, Social Media Marketing, SEO, Brand Strategy, A/B Testing, Google Analytics, Copywriting
+    Tools: Canva, SEMrush, HubSpot",Digital Marketing
+"Vikram - CRM Developer
+    Education: B.Sc in Data Science
+    Summary: Enjoys solving complex business logic problems within the Salesforce platform.
+    Experience: 1 years of experience working as a CRM Developer.
+    Skills: Integration, SOSL, Salesforce Admin, Process Builder, Triggers, Flows, Visualforce
+    Tools: Git, Workbench, SFDX",Salesforce Developer
+"Divya - Data Analyst
+    Education: B.Tech in Electronics
+    Summary: Focused on solving business problems through data driven approaches.
+    Experience: 0 years of experience working as a Data Analyst.
+    Skills: Machine Learning, Python, Scikit-learn, Matplotlib, NLP, SQL, Power BI
+    Tools: Git, AWS SageMaker, Google Colab",Data Science
+"Vikram - Digital Marketing Executive
+    Education: B.Tech in Computer Science
+    Summary: Enjoys crafting data driven marketing campaigns that convert.
+    Experience: 1 years of experience working as a Digital Marketing Executive.
+    Skills: A/B Testing, Marketing Automation, Copywriting, Email Marketing, SEO, Content Marketing, Google Ads
+    Tools: Canva, Google Analytics, HubSpot",Digital Marketing
+"Sameer - Salesforce Developer
+    Education: BCA
+    Summary: Experienced in building custom Salesforce solutions using Apex and LWC.
+    Experience: 6 years of experience working as a Salesforce Developer.
+    Skills: Salesforce Admin, SOQL, SOSL, Visualforce, Process Builder, Validation Rules, REST API
+    Tools: Git, Workbench, Salesforce CLI",Salesforce Developer
+"Rahul - People Operations
+    Education: MBA in Human Resources
+    Summary: Skilled in employee engagement and organizational development.
+    Experience: 6 years of experience working as a People Operations.
+    Skills: Recruitment, Performance Management, Conflict Resolution, HRIS, Training and Development, Labor Law, Payroll
+    Tools: LinkedIn Recruiter, SAP SuccessFactors, Zoho People",HR
+"Divya - Talent Acquisition Specialist
+    Education: B.Tech in Computer Science
+    Summary: Experienced in managing end to end recruitment cycles.
+    Experience: 0 years of experience working as a Talent Acquisition Specialist.
+    Skills: HRIS, Employee Engagement, Labor Law, Talent Acquisition, Training and Development, Performance Management, Payroll
+    Tools: Excel, LinkedIn Recruiter, Workday",HR
+"Ananya - Digital Marketing Executive
+    Education: BCA
+    Summary: Experienced in driving organic growth through SEO and content strategy.
+    Experience: 3 years of experience working as a Digital Marketing Executive.
+    Skills: Marketing Automation, Content Marketing, Copywriting, A/B Testing, Google Analytics, PPC, Brand Strategy
+    Tools: SEMrush, HubSpot, Canva",Digital Marketing
+"Priya - ML Engineer
+    Education: M.Tech in Computer Engineering
+    Summary: Experienced in building predictive models and analyzing large datasets.
+    Experience: 1 years of experience working as a ML Engineer.
+    Skills: Power BI, Scikit-learn, Pandas, Machine Learning, TensorFlow, Deep Learning, Keras
+    Tools: Google Colab, Tableau, Git",Data Science
+"Aarav - Talent Acquisition Specialist
+    Education: MBA in Human Resources
+    Summary: Focused on building positive workplace culture and retention strategies.
+    Experience: 4 years of experience working as a Talent Acquisition Specialist.
+    Skills: Onboarding, Talent Acquisition, Training and Development, Payroll, Employee Engagement, HRIS, Performance Management
+    Tools: Excel, Workday, LinkedIn Recruiter",HR
+"Arjun - Cloud Engineer
+    Education: B.Com
+    Summary: Experienced in automating deployment pipelines and infrastructure management.
+    Experience: 2 years of experience working as a Cloud Engineer.
+    Skills: Kubernetes, CI CD, Jenkins, Bash Scripting, Docker, Monitoring, Azure
+    Tools: Kubernetes, Prometheus, Terraform",DevOps
+"Neha - Frontend Developer
+    Education: B.Sc in Data Science
+    Summary: Enjoys creating seamless user experiences across devices.
+    Experience: 0 years of experience working as a Frontend Developer.
+    Skills: TypeScript, HTML, GraphQL, React, Node.js, Next.js, JavaScript
+    Tools: Postman, Figma, Git",Web Development
+"Divya - Salesforce Developer
+    Education: B.Com
+    Summary: Experienced in building custom Salesforce solutions using Apex and LWC.
+    Experience: 3 years of experience working as a Salesforce Developer.
+    Skills: Flows, REST API, Data Modeling, SOQL, Lightning Web Components, Apex, Triggers
+    Tools: SFDX, VS Code, Git",Salesforce Developer
+"Divya - Site Reliability Engineer
+    Education: B.Sc in Data Science
+    Summary: Experienced in automating deployment pipelines and infrastructure management.
+    Experience: 4 years of experience working as a Site Reliability Engineer.
+    Skills: Kubernetes, Bash Scripting, Monitoring, Linux, Infrastructure as Code, Ansible, Azure
+    Tools: Grafana, Terraform, Kubernetes",DevOps
+"Sameer - Salesforce Consultant
+    Education: BCA
+    Summary: Experienced in building custom Salesforce solutions using Apex and LWC.
+    Experience: 3 years of experience working as a Salesforce Consultant.
+    Skills: Validation Rules, Data Modeling, Lightning Web Components, Salesforce Admin, Triggers, REST API, Visualforce
+    Tools: Workbench, Git, VS Code",Salesforce Developer
+"Aditya - CRM Developer
+    Education: B.Sc in Data Science
+    Summary: Focused on optimizing business processes with Salesforce Flows.
+    Experience: 5 years of experience working as a CRM Developer.
+    Skills: SOQL, REST API, Process Builder, SOSL, Visualforce, Flows, Validation Rules
+    Tools: VS Code, SFDX, Salesforce CLI",Salesforce Developer
+"Aditya - Frontend Developer
+    Education: B.Tech in Computer Science
+    Summary: Experienced with modern JavaScript frameworks and REST API integration.
+    Experience: 4 years of experience working as a Frontend Developer.
+    Skills: JavaScript, Tailwind CSS, TypeScript, HTML, Redux, CSS, Node.js
+    Tools: Docker, Figma, Git",Web Development
+"Ananya - HR Executive
+    Education: B.Com
+    Summary: Enjoys aligning HR practices with overall business goals.
+    Experience: 5 years of experience working as a HR Executive.
+    Skills: Training and Development, Talent Acquisition, Onboarding, Conflict Resolution, Employee Engagement, HRIS, Payroll
+    Tools: Workday, Zoho People, Excel",HR
+"Sameer - Salesforce Developer
+    Education: B.E in Information Technology
+    Summary: Skilled in designing scalable CRM data models and automation.
+    Experience: 0 years of experience working as a Salesforce Developer.
+    Skills: Salesforce Admin, Validation Rules, Apex, Visualforce, SOSL, SOQL, Triggers
+    Tools: Salesforce CLI, SFDX, Git",Salesforce Developer
+"Karan - Data Analyst
+    Education: MBA in Human Resources
+    Summary: Experienced in building predictive models and analyzing large datasets.
+    Experience: 5 years of experience working as a Data Analyst.
+    Skills: Python, NumPy, Computer Vision, TensorFlow, SQL, Statistics, NLP
+    Tools: AWS SageMaker, Jupyter Notebook, Google Colab",Data Science
+"Sneha - ML Engineer
+    Education: M.Tech in Computer Engineering
+    Summary: Experienced in building predictive models and analyzing large datasets.
+    Experience: 5 years of experience working as a ML Engineer.
+    Skills: SQL, Python, TensorFlow, Matplotlib, Statistics, Machine Learning, NLP
+    Tools: Google Colab, Jupyter Notebook, Tableau",Data Science
+"Rahul - Data Scientist
+    Education: MCA
+    Summary: Experienced in building predictive models and analyzing large datasets.
+    Experience: 2 years of experience working as a Data Scientist.
+    Skills: Data Visualization, Computer Vision, Matplotlib, Statistics, NLP, Scikit-learn, Keras
+    Tools: AWS SageMaker, Jupyter Notebook, Tableau",Data Science
+"Aarav - Talent Acquisition Specialist
+    Education: BCA
+    Summary: Enjoys aligning HR practices with overall business goals.
+    Experience: 5 years of experience working as a Talent Acquisition Specialist.
+    Skills: Training and Development, Talent Acquisition, Payroll, Conflict Resolution, Employee Engagement, Performance Management, Labor Law
+    Tools: Excel, SAP SuccessFactors, Zoho People",HR
+"Isha - SEO Specialist
+    Education: B.Tech in Electronics
+    Summary: Experienced in driving organic growth through SEO and content strategy.
+    Experience: 5 years of experience working as a SEO Specialist.
+    Skills: Brand Strategy, Content Marketing, SEO, A/B Testing, Marketing Automation, Google Ads, Email Marketing
+    Tools: HubSpot, Google Analytics, Mailchimp",Digital Marketing
+"Sameer - CRM Developer
+    Education: B.E in Information Technology
+    Summary: Focused on optimizing business processes with Salesforce Flows.
+    Experience: 1 years of experience working as a CRM Developer.
+    Skills: Apex, Data Modeling, Lightning Web Components, Validation Rules, Triggers, REST API, Process Builder
+    Tools: SFDX, Workbench, Salesforce CLI",Salesforce Developer
+"Kavya - Infrastructure Engineer
+    Education: B.E in Information Technology
+    Summary: Focused on improving system reliability and deployment speed.
+    Experience: 5 years of experience working as a Infrastructure Engineer.
+    Skills: CI CD, Git, Bash Scripting, Terraform, Monitoring, Azure, AWS
+    Tools: Kubernetes, Grafana, Terraform",DevOps
+"Priya - Data Analyst
+    Education: BCA
+    Summary: Experienced in building predictive models and analyzing large datasets.
+    Experience: 5 years of experience working as a Data Analyst.
+    Skills: Matplotlib, Keras, Scikit-learn, Statistics, Computer Vision, Pandas, Power BI
+    Tools: Git, AWS SageMaker, Tableau",Data Science
+"Rohan - Content Strategist
+    Education: B.E in Information Technology
+    Summary: Skilled in running paid campaigns and analyzing performance metrics.
+    Experience: 5 years of experience working as a Content Strategist.
+    Skills: Copywriting, Google Ads, Brand Strategy, Social Media Marketing, Email Marketing, Marketing Automation, A/B Testing
+    Tools: SEMrush, Canva, Mailchimp",Digital Marketing
+"Divya - Salesforce Administrator
+    Education: BCA
+    Summary: Skilled in designing scalable CRM data models and automation.
+    Experience: 1 years of experience working as a Salesforce Administrator.
+    Skills: Visualforce, Data Modeling, Triggers, Flows, Lightning Web Components, REST API, Apex
+    Tools: Workbench, VS Code, Git",Salesforce Developer
+"Vikram - Talent Acquisition Specialist
+    Education: MBA in Human Resources
+    Summary: Experienced in managing end to end recruitment cycles.
+    Experience: 3 years of experience working as a Talent Acquisition Specialist.
+    Skills: Conflict Resolution, Onboarding, Training and Development, Labor Law, HRIS, Talent Acquisition, Payroll
+    Tools: Excel, Workday, Zoho People",HR
+"Priya - Talent Acquisition Specialist
+    Education: B.E in Information Technology
+    Summary: Enjoys aligning HR practices with overall business goals.
+    Experience: 6 years of experience working as a Talent Acquisition Specialist.
+    Skills: Training and Development, Talent Acquisition, Labor Law, Onboarding, Performance Management, Employee Engagement, Payroll
+    Tools: LinkedIn Recruiter, Workday, Excel",HR
+"Neha - CRM Developer
+    Education: B.Sc in Data Science
+    Summary: Skilled in designing scalable CRM data models and automation.
+    Experience: 6 years of experience working as a CRM Developer.
+    Skills: SOQL, Salesforce Admin, Validation Rules, Data Modeling, Triggers, Visualforce, Process Builder
+    Tools: Workbench, Git, Salesforce CLI",Salesforce Developer
+"Priya - DevOps Engineer
+    Education: MCA
+    Summary: Skilled in container orchestration and cloud native architectures.
+    Experience: 0 years of experience working as a DevOps Engineer.
+    Skills: Jenkins, Monitoring, AWS, Bash Scripting, Linux, Infrastructure as Code, CI CD
+    Tools: Grafana, Terraform, Jenkins",DevOps
+"Aarav - Frontend Developer
+    Education: B.Tech in Computer Science
+    Summary: Focused on writing clean, maintainable code for web platforms.
+    Experience: 2 years of experience working as a Frontend Developer.
+    Skills: Redux, React, Tailwind CSS, TypeScript, MongoDB, Next.js, HTML
+    Tools: Docker, Postman, Figma",Web Development
+"Neha - AI Researcher
+    Education: M.Tech in Computer Engineering
+    Summary: Focused on solving business problems through data driven approaches.
+    Experience: 5 years of experience working as a AI Researcher.
+    Skills: Deep Learning, Pandas, SQL, Python, Machine Learning, Keras, TensorFlow
+    Tools: Jupyter Notebook, Git, AWS SageMaker",Data Science
+"Rohan - Web Developer
+    Education: B.Com
+    Summary: Focused on writing clean, maintainable code for web platforms.
+    Experience: 6 years of experience working as a Web Developer.
+    Skills: JavaScript, GraphQL, Tailwind CSS, Bootstrap, Redux, TypeScript, PostgreSQL
+    Tools: Git, Docker, Postman",Web Development
+"Pooja - Web Developer
+    Education: M.Tech in Computer Engineering
+    Summary: Skilled in building responsive and scalable web applications.
+    Experience: 5 years of experience working as a Web Developer.
+    Skills: CSS, Redux, GraphQL, MongoDB, Express, Bootstrap, JavaScript
+    Tools: VS Code, Git, Postman",Web Development
+"Vikram - DevOps Engineer
+    Education: B.Sc in Data Science
+    Summary: Enjoys building CI CD pipelines that reduce manual effort.
+    Experience: 2 years of experience working as a DevOps Engineer.
+    Skills: Terraform, Kubernetes, Linux, AWS, Ansible, Monitoring, Docker
+    Tools: Jenkins, Terraform, Grafana",DevOps
+"Priya - Data Scientist
+    Education: MBA in Human Resources
+    Summary: Passionate about extracting insights from data using statistical methods.
+    Experience: 2 years of experience working as a Data Scientist.
+    Skills: Computer Vision, Statistics, Machine Learning, SQL, Pandas, Matplotlib, NLP
+    Tools: Git, AWS SageMaker, Tableau",Data Science
+"Divya - Content Strategist
+    Education: B.E in Information Technology
+    Summary: Enjoys crafting data driven marketing campaigns that convert.
+    Experience: 1 years of experience working as a Content Strategist.
+    Skills: A/B Testing, Marketing Automation, Brand Strategy, Social Media Marketing, Email Marketing, Google Ads, Copywriting
+    Tools: Google Analytics, SEMrush, Canva",Digital Marketing
+"Sameer - Infrastructure Engineer
+    Education: B.Com
+    Summary: Focused on improving system reliability and deployment speed.
+    Experience: 6 years of experience working as a Infrastructure Engineer.
+    Skills: Ansible, Git, Linux, CI CD, Terraform, Monitoring, Bash Scripting
+    Tools: Terraform, Kubernetes, Grafana",DevOps
+"Divya - Data Analyst
+    Education: BCA
+    Summary: Experienced in building predictive models and analyzing large datasets.
+    Experience: 0 years of experience working as a Data Analyst.
+    Skills: Power BI, NumPy, Keras, Machine Learning, Deep Learning, TensorFlow, NLP
+    Tools: Git, Jupyter Notebook, Google Colab",Data Science
+"Isha - HR Manager
+    Education: B.E in Information Technology
+    Summary: Focused on building positive workplace culture and retention strategies.
+    Experience: 0 years of experience working as a HR Manager.
+    Skills: Labor Law, Talent Acquisition, Conflict Resolution, HRIS, Training and Development, Performance Management, Payroll
+    Tools: Zoho People, Workday, Excel",HR
+"Ananya - ML Engineer
+    Education: B.Tech in Computer Science
+    Summary: Experienced in building predictive models and analyzing large datasets.
+    Experience: 5 years of experience working as a ML Engineer.
+    Skills: NLP, Statistics, Python, Scikit-learn, Pandas, Computer Vision, Keras
+    Tools: Jupyter Notebook, Google Colab, AWS SageMaker",Data Science
+"Neha - Full Stack Developer
+    Education: M.Tech in Computer Engineering
+    Summary: Skilled in building responsive and scalable web applications.
+    Experience: 6 years of experience working as a Full Stack Developer.
+    Skills: PostgreSQL, Tailwind CSS, CSS, Redux, TypeScript, React, Bootstrap
+    Tools: VS Code, Git, Docker",Web Development
+"Ananya - Data Analyst
+    Education: BCA
+    Summary: Skilled in developing machine learning pipelines from raw data to deployment.
+    Experience: 3 years of experience working as a Data Analyst.
+    Skills: Matplotlib, Data Visualization, Pandas, NumPy, NLP, Scikit-learn, Machine Learning
+    Tools: Google Colab, Git, Jupyter Notebook",Data Science
+"Neha - Cloud Engineer
+    Education: B.Tech in Computer Science
+    Summary: Enjoys building CI CD pipelines that reduce manual effort.
+    Experience: 4 years of experience working as a Cloud Engineer.
+    Skills: Bash Scripting, Jenkins, Infrastructure as Code, Docker, AWS, Monitoring, Git
+    Tools: Prometheus, Jenkins, Grafana",DevOps
+"Rahul - Cloud Engineer
+    Education: MBA in Human Resources
+    Summary: Experienced in automating deployment pipelines and infrastructure management.
+    Experience: 4 years of experience working as a Cloud Engineer.
+    Skills: Kubernetes, Infrastructure as Code, Ansible, Azure, Git, Terraform, Bash Scripting
+    Tools: Grafana, Kubernetes, Prometheus",DevOps
+"Pooja - CRM Developer
+    Education: B.E in Information Technology
+    Summary: Focused on optimizing business processes with Salesforce Flows.
+    Experience: 0 years of experience working as a CRM Developer.
+    Skills: REST API, Validation Rules, SOQL, Apex, Visualforce, Flows, Triggers
+    Tools: SFDX, Git, Salesforce CLI",Salesforce Developer
+"Neha - Talent Acquisition Specialist
+    Education: B.E in Information Technology
+    Summary: Experienced in managing end to end recruitment cycles.
+    Experience: 3 years of experience working as a Talent Acquisition Specialist.
+    Skills: Performance Management, Training and Development, Talent Acquisition, HRIS, Labor Law, Conflict Resolution, Payroll
+    Tools: Zoho People, SAP SuccessFactors, LinkedIn Recruiter",HR
+"Karan - Cloud Engineer
+    Education: B.Tech in Computer Science
+    Summary: Focused on improving system reliability and deployment speed.
+    Experience: 6 years of experience working as a Cloud Engineer.
+    Skills: Terraform, Monitoring, Linux, Jenkins, Infrastructure as Code, Bash Scripting, AWS
+    Tools: Jenkins, Terraform, Prometheus",DevOps
+"Isha - DevOps Engineer
+    Education: MCA
+    Summary: Skilled in container orchestration and cloud native architectures.
+    Experience: 0 years of experience working as a DevOps Engineer.
+    Skills: AWS, Git, Terraform, Kubernetes, Azure, Ansible, Docker
+    Tools: Prometheus, Kubernetes, Jenkins",DevOps
+"Arjun - Content Strategist
+    Education: B.Tech in Computer Science
+    Summary: Skilled in running paid campaigns and analyzing performance metrics.
+    Experience: 6 years of experience working as a Content Strategist.
+    Skills: A/B Testing, Marketing Automation, Brand Strategy, SEO, Google Ads, Google Analytics, Email Marketing
+    Tools: Mailchimp, SEMrush, Google Analytics",Digital Marketing
+"Rahul - Salesforce Administrator
+    Education: B.E in Information Technology
+    Summary: Skilled in designing scalable CRM data models and automation.
+    Experience: 0 years of experience working as a Salesforce Administrator.
+    Skills: SOQL, Integration, Lightning Web Components, Validation Rules, REST API, Data Modeling, SOSL
+    Tools: Git, Salesforce CLI, SFDX",Salesforce Developer
+"Sameer - Salesforce Consultant
+    Education: MBA in Human Resources
+    Summary: Experienced in building custom Salesforce solutions using Apex and LWC.
+    Experience: 6 years of experience working as a Salesforce Consultant.
+    Skills: Integration, Apex, SOSL, Flows, Data Modeling, Validation Rules, Lightning Web Components
+    Tools: Workbench, Salesforce CLI, VS Code",Salesforce Developer
+"Arjun - Salesforce Consultant
+    Education: MBA in Human Resources
+    Summary: Focused on optimizing business processes with Salesforce Flows.
+    Experience: 2 years of experience working as a Salesforce Consultant.
+    Skills: REST API, Visualforce, Data Modeling, Salesforce Admin, Lightning Web Components, Process Builder, SOSL
+    Tools: Workbench, Salesforce CLI, Git",Salesforce Developer
+"Ananya - HR Executive
+    Education: BCA
+    Summary: Focused on building positive workplace culture and retention strategies.
+    Experience: 5 years of experience working as a HR Executive.
+    Skills: Performance Management, Labor Law, HRIS, Talent Acquisition, Recruitment, Conflict Resolution, Onboarding
+    Tools: Zoho People, SAP SuccessFactors, Excel",HR
+"Kavya - DevOps Engineer
+    Education: MBA in Human Resources
+    Summary: Focused on improving system reliability and deployment speed.
+    Experience: 0 years of experience working as a DevOps Engineer.
+    Skills: Ansible, Linux, Kubernetes, Git, Monitoring, CI CD, Infrastructure as Code
+    Tools: Jenkins, Terraform, Prometheus",DevOps
+"Rahul - Talent Acquisition Specialist
+    Education: B.Sc in Data Science
+    Summary: Experienced in managing end to end recruitment cycles.
+    Experience: 3 years of experience working as a Talent Acquisition Specialist.
+    Skills: HRIS, Performance Management, Onboarding, Training and Development, Recruitment, Conflict Resolution, Employee Engagement
+    Tools: Zoho People, LinkedIn Recruiter, Workday",HR
+"Sameer - Site Reliability Engineer
+    Education: MCA
+    Summary: Focused on improving system reliability and deployment speed.
+    Experience: 4 years of experience working as a Site Reliability Engineer.
+    Skills: Jenkins, Ansible, CI CD, Azure, AWS, Monitoring, Infrastructure as Code
+    Tools: Kubernetes, Jenkins, Terraform",DevOps
+"Aditya - DevOps Engineer
+    Education: B.Com
+    Summary: Enjoys building CI CD pipelines that reduce manual effort.
+    Experience: 0 years of experience working as a DevOps Engineer.
+    Skills: Linux, Ansible, Bash Scripting, Azure, Terraform, Monitoring, Infrastructure as Code
+    Tools: Terraform, Grafana, Jenkins",DevOps
+"Neha - HR Executive
+    Education: MCA
+    Summary: Enjoys aligning HR practices with overall business goals.
+    Experience: 5 years of experience working as a HR Executive.
+    Skills: Conflict Resolution, HRIS, Recruitment, Talent Acquisition, Labor Law, Payroll, Onboarding
+    Tools: LinkedIn Recruiter, Zoho People, Workday",HR
+"Kavya - SEO Specialist
+    Education: B.Tech in Electronics
+    Summary: Focused on building brand presence across digital channels.
+    Experience: 3 years of experience working as a SEO Specialist.
+    Skills: Marketing Automation, Email Marketing, Brand Strategy, SEO, Social Media Marketing, A/B Testing, Google Ads
+    Tools: Google Analytics, SEMrush, HubSpot",Digital Marketing
+"Aarav - People Operations
+    Education: MBA in Human Resources
+    Summary: Skilled in employee engagement and organizational development.
+    Experience: 3 years of experience working as a People Operations.
+    Skills: Training and Development, Recruitment, Employee Engagement, Payroll, Performance Management, Conflict Resolution, HRIS
+    Tools: Zoho People, LinkedIn Recruiter, SAP SuccessFactors",HR
+"Isha - CRM Developer
+    Education: B.Tech in Electronics
+    Summary: Enjoys solving complex business logic problems within the Salesforce platform.
+    Experience: 4 years of experience working as a CRM Developer.
+    Skills: Salesforce Admin, SOSL, Visualforce, SOQL, Integration, REST API, Data Modeling
+    Tools: VS Code, SFDX, Git",Salesforce Developer
+"Aarav - CRM Developer
+    Education: BCA
+    Summary: Skilled in designing scalable CRM data models and automation.
+    Experience: 0 years of experience working as a CRM Developer.
+    Skills: Apex, REST API, Lightning Web Components, Salesforce Admin, Flows, SOQL, SOSL
+    Tools: Workbench, Salesforce CLI, Git",Salesforce Developer
+"Aarav - AI Researcher
+    Education: BCA
+    Summary: Focused on solving business problems through data driven approaches.
+    Experience: 5 years of experience working as a AI Researcher.
+    Skills: NLP, NumPy, Deep Learning, Power BI, SQL, Data Visualization, Python
+    Tools: AWS SageMaker, Jupyter Notebook, Git",Data Science
+"Sneha - Salesforce Developer
+    Education: B.Sc in Data Science
+    Summary: Enjoys solving complex business logic problems within the Salesforce platform.
+    Experience: 6 years of experience working as a Salesforce Developer.
+    Skills: Lightning Web Components, SOQL, Integration, SOSL, Process Builder, Salesforce Admin, Apex
+    Tools: VS Code, Salesforce CLI, Workbench",Salesforce Developer
+"Rohan - CRM Developer
+    Education: MCA
+    Summary: Experienced in building custom Salesforce solutions using Apex and LWC.
+    Experience: 3 years of experience working as a CRM Developer.
+    Skills: Flows, Visualforce, Data Modeling, Lightning Web Components, Process Builder, SOSL, Validation Rules
+    Tools: Workbench, SFDX, Salesforce CLI",Salesforce Developer
+"Pooja - People Operations
+    Education: B.Com
+    Summary: Experienced in managing end to end recruitment cycles.
+    Experience: 0 years of experience working as a People Operations.
+    Skills: Performance Management, Employee Engagement, HRIS, Training and Development, Recruitment, Talent Acquisition, Onboarding
+    Tools: LinkedIn Recruiter, Workday, Excel",HR
+"Kavya - Talent Acquisition Specialist
+    Education: B.Com
+    Summary: Focused on building positive workplace culture and retention strategies.
+    Experience: 1 years of experience working as a Talent Acquisition Specialist.
+    Skills: Onboarding, Conflict Resolution, Recruitment, Performance Management, Labor Law, HRIS, Training and Development
+    Tools: Workday, Zoho People, LinkedIn Recruiter",HR
+"Karan - Backend Developer
+    Education: B.E in Information Technology
+    Summary: Experienced with modern JavaScript frameworks and REST API integration.
+    Experience: 6 years of experience working as a Backend Developer.
+    Skills: Node.js, React, JavaScript, TypeScript, Tailwind CSS, CSS, Redux
+    Tools: Docker, Figma, Postman",Web Development
+"Arjun - ML Engineer
+    Education: M.Tech in Computer Engineering
+    Summary: Skilled in developing machine learning pipelines from raw data to deployment.
+    Experience: 2 years of experience working as a ML Engineer.
+    Skills: Deep Learning, Data Visualization, Power BI, Keras, Machine Learning, Computer Vision, NLP
+    Tools: Tableau, AWS SageMaker, Google Colab",Data Science
+"Aditya - SEO Specialist
+    Education: B.Tech in Electronics
+    Summary: Skilled in running paid campaigns and analyzing performance metrics.
+    Experience: 4 years of experience working as a SEO Specialist.
+    Skills: Social Media Marketing, Copywriting, Brand Strategy, Email Marketing, Marketing Automation, A/B Testing, PPC
+    Tools: SEMrush, Google Analytics, Canva",Digital Marketing
+"Rohan - ML Engineer
+    Education: B.Sc in Data Science
+    Summary: Experienced in building predictive models and analyzing large datasets.
+    Experience: 6 years of experience working as a ML Engineer.
+    Skills: Data Visualization, Scikit-learn, NLP, Statistics, Matplotlib, Machine Learning, Power BI
+    Tools: AWS SageMaker, Tableau, Jupyter Notebook",Data Science
+"Sameer - DevOps Engineer
+    Education: MBA in Human Resources
+    Summary: Experienced in automating deployment pipelines and infrastructure management.
+    Experience: 5 years of experience working as a DevOps Engineer.
+    Skills: Ansible, Monitoring, Docker, Kubernetes, Terraform, Git, Infrastructure as Code
+    Tools: Prometheus, Grafana, Jenkins",DevOps
+"Isha - DevOps Engineer
+    Education: M.Tech in Computer Engineering
+    Summary: Enjoys building CI CD pipelines that reduce manual effort.
+    Experience: 1 years of experience working as a DevOps Engineer.
+    Skills: Git, Ansible, Jenkins, CI CD, Monitoring, AWS, Infrastructure as Code
+    Tools: Prometheus, Grafana, Jenkins",DevOps
+"Aditya - Data Scientist
+    Education: MCA
+    Summary: Focused on solving business problems through data driven approaches.
+    Experience: 6 years of experience working as a Data Scientist.
+    Skills: Pandas, Machine Learning, Keras, Statistics, Deep Learning, NumPy, Power BI
+    Tools: Google Colab, Tableau, AWS SageMaker",Data Science
+"Pooja - Backend Developer
+    Education: B.E in Information Technology
+    Summary: Focused on writing clean, maintainable code for web platforms.
+    Experience: 2 years of experience working as a Backend Developer.
+    Skills: Express, Next.js, MongoDB, JavaScript, React, GraphQL, Bootstrap
+    Tools: Postman, Figma, VS Code",Web Development
+"Karan - Salesforce Consultant
+    Education: MCA
+    Summary: Skilled in designing scalable CRM data models and automation.
+    Experience: 2 years of experience working as a Salesforce Consultant.
+    Skills: Salesforce Admin, REST API, Process Builder, SOQL, Data Modeling, Integration, SOSL
+    Tools: Salesforce CLI, SFDX, VS Code",Salesforce Developer
+"Isha - Data Analyst
+    Education: MCA
+    Summary: Experienced in building predictive models and analyzing large datasets.
+    Experience: 5 years of experience working as a Data Analyst.
+    Skills: TensorFlow, Matplotlib, Scikit-learn, Machine Learning, SQL, Statistics, Keras
+    Tools: AWS SageMaker, Git, Google Colab",Data Science
+"Karan - People Operations
+    Education: B.Tech in Computer Science
+    Summary: Enjoys aligning HR practices with overall business goals.
+    Experience: 2 years of experience working as a People Operations.
+    Skills: HRIS, Employee Engagement, Recruitment, Training and Development, Labor Law, Payroll, Performance Management
+    Tools: Workday, Excel, SAP SuccessFactors",HR
+"Neha - Content Strategist
+    Education: MBA in Human Resources
+    Summary: Experienced in driving organic growth through SEO and content strategy.
+    Experience: 6 years of experience working as a Content Strategist.
+    Skills: Copywriting, A/B Testing, Google Ads, Email Marketing, Social Media Marketing, Google Analytics, Content Marketing
+    Tools: SEMrush, Mailchimp, Google Analytics",Digital Marketing
+"Karan - Frontend Developer
+    Education: MBA in Human Resources
+    Summary: Focused on writing clean, maintainable code for web platforms.
+    Experience: 4 years of experience working as a Frontend Developer.
+    Skills: TypeScript, Redux, PostgreSQL, Bootstrap, Express, MongoDB, Next.js
+    Tools: Postman, Docker, Figma",Web Development
+"Aarav - Digital Marketing Executive
+    Education: B.E in Information Technology
+    Summary: Focused on building brand presence across digital channels.
+    Experience: 3 years of experience working as a Digital Marketing Executive.
+    Skills: Copywriting, Brand Strategy, Google Analytics, A/B Testing, PPC, Content Marketing, Google Ads
+    Tools: Canva, SEMrush, HubSpot",Digital Marketing
+"Aarav - Infrastructure Engineer
+    Education: B.Com
+    Summary: Enjoys building CI CD pipelines that reduce manual effort.
+    Experience: 4 years of experience working as a Infrastructure Engineer.
+    Skills: Terraform, Git, Kubernetes, Linux, CI CD, Docker, Bash Scripting
+    Tools: Prometheus, Jenkins, Terraform",DevOps
+"Rohan - ML Engineer
+    Education: MCA
+    Summary: Focused on solving business problems through data driven approaches.
+    Experience: 1 years of experience working as a ML Engineer.
+    Skills: Data Visualization, Computer Vision, Scikit-learn, NLP, Deep Learning, Statistics, SQL
+    Tools: Jupyter Notebook, Git, Google Colab",Data Science
+"Priya - Marketing Analyst
+    Education: BCA
+    Summary: Focused on building brand presence across digital channels.
+    Experience: 1 years of experience working as a Marketing Analyst.
+    Skills: Marketing Automation, Brand Strategy, Email Marketing, A/B Testing, Google Ads, Copywriting, Content Marketing
+    Tools: HubSpot, SEMrush, Mailchimp",Digital Marketing
+"Rahul - People Operations
+    Education: B.E in Information Technology
+    Summary: Skilled in employee engagement and organizational development.
+    Experience: 3 years of experience working as a People Operations.
+    Skills: Payroll, Performance Management, Talent Acquisition, Conflict Resolution, Training and Development, HRIS, Employee Engagement
+    Tools: LinkedIn Recruiter, Workday, Zoho People",HR
+"Isha - People Operations
+    Education: MCA
+    Summary: Enjoys aligning HR practices with overall business goals.
+    Experience: 1 years of experience working as a People Operations.
+    Skills: Recruitment, Conflict Resolution, Labor Law, Onboarding, Payroll, Talent Acquisition, Performance Management
+    Tools: Excel, LinkedIn Recruiter, SAP SuccessFactors",HR
+"Vikram - Data Analyst
+    Education: MCA
+    Summary: Skilled in developing machine learning pipelines from raw data to deployment.
+    Experience: 4 years of experience working as a Data Analyst.
+    Skills: Deep Learning, Data Visualization, Matplotlib, Pandas, Scikit-learn, Statistics, NLP
+    Tools: Tableau, Jupyter Notebook, Git",Data Science
+"Pooja - Talent Acquisition Specialist
+    Education: MCA
+    Summary: Skilled in employee engagement and organizational development.
+    Experience: 3 years of experience working as a Talent Acquisition Specialist.
+    Skills: Payroll, Training and Development, Employee Engagement, Performance Management, Labor Law, Onboarding, Recruitment
+    Tools: SAP SuccessFactors, Workday, Excel",HR
+"Rahul - Backend Developer
+    Education: B.E in Information Technology
+    Summary: Skilled in building responsive and scalable web applications.
+    Experience: 1 years of experience working as a Backend Developer.
+    Skills: JavaScript, HTML, Express, React, TypeScript, Tailwind CSS, GraphQL
+    Tools: Git, Postman, VS Code",Web Development
+"Aditya - Content Strategist
+    Education: B.Tech in Computer Science
+    Summary: Focused on building brand presence across digital channels.
+    Experience: 6 years of experience working as a Content Strategist.
+    Skills: Content Marketing, Google Analytics, Marketing Automation, A/B Testing, Social Media Marketing, SEO, Google Ads
+    Tools: SEMrush, Mailchimp, Google Analytics",Digital Marketing
+"Kavya - HR Manager
+    Education: B.Tech in Electronics
+    Summary: Focused on building positive workplace culture and retention strategies.
+    Experience: 2 years of experience working as a HR Manager.
+    Skills: Payroll, Labor Law, Training and Development, Talent Acquisition, Recruitment, Employee Engagement, Onboarding
+    Tools: Excel, SAP SuccessFactors, LinkedIn Recruiter",HR
+"Pooja - Salesforce Developer
+    Education: B.Tech in Electronics
+    Summary: Experienced in building custom Salesforce solutions using Apex and LWC.
+    Experience: 3 years of experience working as a Salesforce Developer.
+    Skills: Lightning Web Components, Salesforce Admin, Apex, Flows, Visualforce, SOQL, Process Builder
+    Tools: SFDX, Git, Workbench",Salesforce Developer
+"Neha - Digital Marketing Executive
+    Education: B.Sc in Data Science
+    Summary: Enjoys crafting data driven marketing campaigns that convert.
+    Experience: 5 years of experience working as a Digital Marketing Executive.
+    Skills: Brand Strategy, Marketing Automation, A/B Testing, Content Marketing, Google Ads, Social Media Marketing, Email Marketing
+    Tools: SEMrush, Canva, Mailchimp",Digital Marketing
+"Priya - Infrastructure Engineer
+    Education: B.Tech in Electronics
+    Summary: Enjoys building CI CD pipelines that reduce manual effort.
+    Experience: 5 years of experience working as a Infrastructure Engineer.
+    Skills: Ansible, Git, Kubernetes, Infrastructure as Code, Bash Scripting, CI CD, Docker
+    Tools: Grafana, Jenkins, Terraform",DevOps
+"Karan - Frontend Developer
+    Education: B.E in Information Technology
+    Summary: Focused on writing clean, maintainable code for web platforms.
+    Experience: 2 years of experience working as a Frontend Developer.
+    Skills: MongoDB, Next.js, GraphQL, REST API, Bootstrap, PostgreSQL, TypeScript
+    Tools: Figma, VS Code, Docker",Web Development
+"Neha - People Operations
+    Education: B.Tech in Electronics
+    Summary: Focused on building positive workplace culture and retention strategies.
+    Experience: 2 years of experience working as a People Operations.
+    Skills: Onboarding, HRIS, Employee Engagement, Training and Development, Performance Management, Recruitment, Conflict Resolution
+    Tools: Zoho People, LinkedIn Recruiter, Workday",HR
+"Karan - Cloud Engineer
+    Education: B.Sc in Data Science
+    Summary: Experienced in automating deployment pipelines and infrastructure management.
+    Experience: 2 years of experience working as a Cloud Engineer.
+    Skills: Bash Scripting, Jenkins, Azure, Kubernetes, Infrastructure as Code, AWS, Linux
+    Tools: Prometheus, Kubernetes, Terraform",DevOps
+"Isha - HR Executive
+    Education: M.Tech in Computer Engineering
+    Summary: Skilled in employee engagement and organizational development.
+    Experience: 4 years of experience working as a HR Executive.
+    Skills: Labor Law, Employee Engagement, Performance Management, HRIS, Conflict Resolution, Recruitment, Talent Acquisition
+    Tools: Workday, LinkedIn Recruiter, Excel",HR
+"Ananya - HR Executive
+    Education: MCA
+    Summary: Focused on building positive workplace culture and retention strategies.
+    Experience: 0 years of experience working as a HR Executive.
+    Skills: Talent Acquisition, Labor Law, Training and Development, Payroll, Performance Management, HRIS, Conflict Resolution
+    Tools: Zoho People, Excel, Workday",HR
+"Rahul - ML Engineer
+    Education: B.E in Information Technology
+    Summary: Passionate about extracting insights from data using statistical methods.
+    Experience: 4 years of experience working as a ML Engineer.
+    Skills: Keras, Pandas, NLP, Data Visualization, NumPy, Scikit-learn, SQL
+    Tools: AWS SageMaker, Tableau, Git",Data Science
+"Karan - Marketing Analyst
+    Education: B.Tech in Computer Science
+    Summary: Skilled in running paid campaigns and analyzing performance metrics.
+    Experience: 3 years of experience working as a Marketing Analyst.
+    Skills: Google Ads, Content Marketing, SEO, Marketing Automation, A/B Testing, Brand Strategy, Social Media Marketing
+    Tools: Mailchimp, HubSpot, SEMrush",Digital Marketing
+"Kavya - AI Researcher
+    Education: MCA
+    Summary: Skilled in developing machine learning pipelines from raw data to deployment.
+    Experience: 0 years of experience working as a AI Researcher.
+    Skills: Keras, Power BI, Scikit-learn, Pandas, TensorFlow, Deep Learning, Computer Vision
+    Tools: AWS SageMaker, Git, Google Colab",Data Science
+"Rahul - Salesforce Administrator
+    Education: BCA
+    Summary: Experienced in building custom Salesforce solutions using Apex and LWC.
+    Experience: 1 years of experience working as a Salesforce Administrator.
+    Skills: Salesforce Admin, Triggers, Lightning Web Components, Process Builder, SOSL, Apex, SOQL
+    Tools: Git, VS Code, Workbench",Salesforce Developer
+"Sameer - CRM Developer
+    Education: M.Tech in Computer Engineering
+    Summary: Experienced in building custom Salesforce solutions using Apex and LWC.
+    Experience: 4 years of experience working as a CRM Developer.
+    Skills: SOQL, Lightning Web Components, Validation Rules, Visualforce, Salesforce Admin, Integration, Apex
+    Tools: VS Code, Workbench, SFDX",Salesforce Developer
+"Pooja - DevOps Engineer
+    Education: B.E in Information Technology
+    Summary: Enjoys building CI CD pipelines that reduce manual effort.
+    Experience: 5 years of experience working as a DevOps Engineer.
+    Skills: Azure, Ansible, Bash Scripting, Docker, Infrastructure as Code, Linux, Kubernetes
+    Tools: Grafana, Jenkins, Terraform",DevOps
+"Arjun - CRM Developer
+    Education: B.Tech in Computer Science
+    Summary: Focused on optimizing business processes with Salesforce Flows.
+    Experience: 6 years of experience working as a CRM Developer.
+    Skills: Validation Rules, Salesforce Admin, Data Modeling, SOSL, Triggers, Visualforce, Integration
+    Tools: SFDX, Git, VS Code",Salesforce Developer
+"Karan - CRM Developer
+    Education: B.Sc in Data Science
+    Summary: Experienced in building custom Salesforce solutions using Apex and LWC.
+    Experience: 0 years of experience working as a CRM Developer.
+    Skills: Apex, REST API, Visualforce, Integration, Validation Rules, SOSL, Lightning Web Components
+    Tools: VS Code, Workbench, Salesforce CLI",Salesforce Developer
+"Sneha - AI Researcher
+    Education: B.Sc in Data Science
+    Summary: Focused on solving business problems through data driven approaches.
+    Experience: 5 years of experience working as a AI Researcher.
+    Skills: Deep Learning, Matplotlib, TensorFlow, SQL, Machine Learning, Computer Vision, Python
+    Tools: Git, Jupyter Notebook, AWS SageMaker",Data Science
+"Ananya - Data Scientist
+    Education: M.Tech in Computer Engineering
+    Summary: Experienced in building predictive models and analyzing large datasets.
+    Experience: 5 years of experience working as a Data Scientist.
+    Skills: Computer Vision, SQL, Matplotlib, Python, Keras, Data Visualization, Machine Learning
+    Tools: Tableau, Jupyter Notebook, Git",Data Science
+"Ananya - SEO Specialist
+    Education: M.Tech in Computer Engineering
+    Summary: Skilled in running paid campaigns and analyzing performance metrics.
+    Experience: 0 years of experience working as a SEO Specialist.
+    Skills: Social Media Marketing, A/B Testing, Brand Strategy, Google Analytics, Google Ads, SEO, Marketing Automation
+    Tools: Google Analytics, HubSpot, Mailchimp",Digital Marketing
+"Arjun - Salesforce Developer
+    Education: B.Tech in Computer Science
+    Summary: Enjoys solving complex business logic problems within the Salesforce platform.
+    Experience: 3 years of experience working as a Salesforce Developer.
+    Skills: REST API, SOQL, SOSL, Flows, Integration, Triggers, Visualforce
+    Tools: Git, Salesforce CLI, SFDX",Salesforce Developer
+"Kavya - People Operations
+    Education: BCA
+    Summary: Enjoys aligning HR practices with overall business goals.
+    Experience: 2 years of experience working as a People Operations.
+    Skills: Onboarding, Talent Acquisition, Employee Engagement, Training and Development, Labor Law, Recruitment, Performance Management
+    Tools: Excel, Workday, SAP SuccessFactors",HR
+"Priya - Data Scientist
+    Education: MCA
+    Summary: Skilled in developing machine learning pipelines from raw data to deployment.
+    Experience: 5 years of experience working as a Data Scientist.
+    Skills: Matplotlib, TensorFlow, Scikit-learn, Statistics, Keras, Computer Vision, Power BI
+    Tools: AWS SageMaker, Google Colab, Tableau",Data Science
+"Neha - People Operations
+    Education: MCA
+    Summary: Enjoys aligning HR practices with overall business goals.
+    Experience: 1 years of experience working as a People Operations.
+    Skills: Recruitment, Talent Acquisition, Payroll, Performance Management, Onboarding, HRIS, Employee Engagement
+    Tools: LinkedIn Recruiter, Excel, Zoho People",HR
+"Isha - Salesforce Administrator
+    Education: B.Com
+    Summary: Focused on optimizing business processes with Salesforce Flows.
+    Experience: 4 years of experience working as a Salesforce Administrator.
+    Skills: SOSL, Apex, Flows, Visualforce, Validation Rules, Salesforce Admin, Integration
+    Tools: Salesforce CLI, Workbench, SFDX",Salesforce Developer
+"Sameer - Talent Acquisition Specialist
+    Education: BCA
+    Summary: Skilled in employee engagement and organizational development.
+    Experience: 1 years of experience working as a Talent Acquisition Specialist.
+    Skills: Onboarding, Talent Acquisition, HRIS, Labor Law, Training and Development, Payroll, Recruitment
+    Tools: Workday, Zoho People, SAP SuccessFactors",HR
+"Divya - Infrastructure Engineer
+    Education: B.Sc in Data Science
+    Summary: Enjoys building CI CD pipelines that reduce manual effort.
+    Experience: 1 years of experience working as a Infrastructure Engineer.
+    Skills: Git, Monitoring, Jenkins, CI CD, Azure, Docker, Linux
+    Tools: Terraform, Jenkins, Prometheus",DevOps
+"Isha - Salesforce Administrator
+    Education: M.Tech in Computer Engineering
+    Summary: Focused on optimizing business processes with Salesforce Flows.
+    Experience: 6 years of experience working as a Salesforce Administrator.
+    Skills: Flows, Salesforce Admin, SOQL, Lightning Web Components, REST API, Visualforce, Process Builder
+    Tools: Git, Salesforce CLI, SFDX",Salesforce Developer
+"Priya - Marketing Analyst
+    Education: M.Tech in Computer Engineering
+    Summary: Experienced in driving organic growth through SEO and content strategy.
+    Experience: 3 years of experience working as a Marketing Analyst.
+    Skills: PPC, Copywriting, A/B Testing, Content Marketing, Brand Strategy, Google Ads, Social Media Marketing
+    Tools: Canva, SEMrush, HubSpot",Digital Marketing
+"Aarav - HR Executive
+    Education: MCA
+    Summary: Enjoys aligning HR practices with overall business goals.
+    Experience: 5 years of experience working as a HR Executive.
+    Skills: Recruitment, Labor Law, Training and Development, Conflict Resolution, Talent Acquisition, Performance Management, Payroll
+    Tools: LinkedIn Recruiter, SAP SuccessFactors, Excel",HR
+"Vikram - DevOps Engineer
+    Education: B.E in Information Technology
+    Summary: Experienced in automating deployment pipelines and infrastructure management.
+    Experience: 6 years of experience working as a DevOps Engineer.
+    Skills: Ansible, Monitoring, Kubernetes, CI CD, Terraform, Linux, Docker
+    Tools: Terraform, Grafana, Prometheus",DevOps
+"Aditya - Digital Marketing Executive
+    Education: B.Tech in Electronics
+    Summary: Skilled in running paid campaigns and analyzing performance metrics.
+    Experience: 1 years of experience working as a Digital Marketing Executive.
+    Skills: Marketing Automation, Google Analytics, Brand Strategy, Social Media Marketing, Email Marketing, Content Marketing, Google Ads
+    Tools: SEMrush, HubSpot, Mailchimp",Digital Marketing
+"Arjun - Talent Acquisition Specialist
+    Education: BCA
+    Summary: Enjoys aligning HR practices with overall business goals.
+    Experience: 4 years of experience working as a Talent Acquisition Specialist.
+    Skills: HRIS, Payroll, Talent Acquisition, Recruitment, Labor Law, Employee Engagement, Performance Management
+    Tools: Excel, SAP SuccessFactors, Zoho People",HR
+"Pooja - People Operations
+    Education: B.Sc in Data Science
+    Summary: Skilled in employee engagement and organizational development.
+    Experience: 4 years of experience working as a People Operations.
+    Skills: Recruitment, HRIS, Conflict Resolution, Talent Acquisition, Training and Development, Employee Engagement, Payroll
+    Tools: LinkedIn Recruiter, Excel, Workday",HR
+"Arjun - Backend Developer
+    Education: B.Sc in Data Science
+    Summary: Skilled in building responsive and scalable web applications.
+    Experience: 5 years of experience working as a Backend Developer.
+    Skills: TypeScript, Next.js, CSS, React, HTML, REST API, Express
+    Tools: Docker, Git, Figma",Web Development
+"Pooja - Full Stack Developer
+    Education: B.Com
+    Summary: Skilled in building responsive and scalable web applications.
+    Experience: 5 years of experience working as a Full Stack Developer.
+    Skills: TypeScript, JavaScript, Bootstrap, Express, MongoDB, Next.js, Node.js
+    Tools: Git, VS Code, Docker",Web Development
+"Arjun - Full Stack Developer
+    Education: MBA in Human Resources
+    Summary: Enjoys creating seamless user experiences across devices.
+    Experience: 4 years of experience working as a Full Stack Developer.
+    Skills: PostgreSQL, Bootstrap, Express, GraphQL, Tailwind CSS, Node.js, REST API
+    Tools: Git, Figma, Docker",Web Development
+"Aarav - SEO Specialist
+    Education: BCA
+    Summary: Focused on building brand presence across digital channels.
+    Experience: 4 years of experience working as a SEO Specialist.
+    Skills: Marketing Automation, Copywriting, SEO, A/B Testing, PPC, Social Media Marketing, Content Marketing
+    Tools: Google Analytics, HubSpot, SEMrush",Digital Marketing
+"Sameer - Web Developer
+    Education: M.Tech in Computer Engineering
+    Summary: Experienced with modern JavaScript frameworks and REST API integration.
+    Experience: 5 years of experience working as a Web Developer.
+    Skills: Tailwind CSS, Bootstrap, CSS, Express, MongoDB, PostgreSQL, Node.js
+    Tools: Figma, Docker, Postman",Web Development
+"Arjun - SEO Specialist
+    Education: B.Tech in Computer Science
+    Summary: Focused on building brand presence across digital channels.
+    Experience: 1 years of experience working as a SEO Specialist.
+    Skills: Brand Strategy, Social Media Marketing, Google Analytics, Google Ads, Copywriting, Email Marketing, A/B Testing
+    Tools: SEMrush, HubSpot, Mailchimp",Digital Marketing
+"Vikram - Frontend Developer
+    Education: B.Tech in Electronics
+    Summary: Experienced with modern JavaScript frameworks and REST API integration.
+    Experience: 4 years of experience working as a Frontend Developer.
+    Skills: TypeScript, React, GraphQL, Express, JavaScript, PostgreSQL, HTML
+    Tools: Postman, Git, VS Code",Web Development
+"Karan - Infrastructure Engineer
+    Education: B.Tech in Computer Science
+    Summary: Enjoys building CI CD pipelines that reduce manual effort.
+    Experience: 3 years of experience working as a Infrastructure Engineer.
+    Skills: Bash Scripting, Docker, CI CD, Jenkins, Git, Infrastructure as Code, Azure
+    Tools: Jenkins, Terraform, Grafana",DevOps
+"Divya - SEO Specialist
+    Education: B.E in Information Technology
+    Summary: Skilled in running paid campaigns and analyzing performance metrics.
+    Experience: 5 years of experience working as a SEO Specialist.
+    Skills: Marketing Automation, Brand Strategy, SEO, Google Ads, Copywriting, Social Media Marketing, A/B Testing
+    Tools: Canva, Google Analytics, Mailchimp",Digital Marketing
+"Vikram - Salesforce Consultant
+    Education: M.Tech in Computer Engineering
+    Summary: Focused on optimizing business processes with Salesforce Flows.
+    Experience: 0 years of experience working as a Salesforce Consultant.
+    Skills: Flows, Triggers, Process Builder, Integration, SOQL, Salesforce Admin, Visualforce
+    Tools: Salesforce CLI, VS Code, Git",Salesforce Developer
+"Aarav - Infrastructure Engineer
+    Education: B.Tech in Electronics
+    Summary: Experienced in automating deployment pipelines and infrastructure management.
+    Experience: 2 years of experience working as a Infrastructure Engineer.
+    Skills: Kubernetes, CI CD, Ansible, Bash Scripting, Azure, Terraform, Infrastructure as Code
+    Tools: Terraform, Kubernetes, Jenkins",DevOps
+"Aarav - Backend Developer
+    Education: MBA in Human Resources
+    Summary: Focused on writing clean, maintainable code for web platforms.
+    Experience: 2 years of experience working as a Backend Developer.
+    Skills: MongoDB, HTML, TypeScript, Express, React, Tailwind CSS, PostgreSQL
+    Tools: Git, VS Code, Postman",Web Development
+"Pooja - DevOps Engineer
+    Education: B.Sc in Data Science
+    Summary: Enjoys building CI CD pipelines that reduce manual effort.
+    Experience: 5 years of experience working as a DevOps Engineer.
+    Skills: Kubernetes, Infrastructure as Code, Terraform, Jenkins, AWS, Git, Docker
+    Tools: Kubernetes, Terraform, Jenkins",DevOps
+"Kavya - ML Engineer
+    Education: B.Tech in Computer Science
+    Summary: Experienced in building predictive models and analyzing large datasets.
+    Experience: 4 years of experience working as a ML Engineer.
+    Skills: Power BI, NumPy, Pandas, SQL, Computer Vision, Scikit-learn, Machine Learning
+    Tools: Jupyter Notebook, Google Colab, Tableau",Data Science
+"Neha - Salesforce Administrator
+    Education: B.E in Information Technology
+    Summary: Experienced in building custom Salesforce solutions using Apex and LWC.
+    Experience: 2 years of experience working as a Salesforce Administrator.
+    Skills: Flows, SOQL, Visualforce, Data Modeling, REST API, Triggers, Integration
+    Tools: VS Code, Workbench, Git",Salesforce Developer
+"Kavya - AI Researcher
+    Education: MCA
+    Summary: Passionate about extracting insights from data using statistical methods.
+    Experience: 3 years of experience working as a AI Researcher.
+    Skills: Deep Learning, Python, NumPy, Data Visualization, SQL, Keras, Pandas
+    Tools: AWS SageMaker, Jupyter Notebook, Tableau",Data Science
+"Sameer - Full Stack Developer
+    Education: BCA
+    Summary: Experienced with modern JavaScript frameworks and REST API integration.
+    Experience: 4 years of experience working as a Full Stack Developer.
+    Skills: REST API, CSS, PostgreSQL, Tailwind CSS, Redux, Node.js, TypeScript
+    Tools: Figma, VS Code, Git",Web Development
+"Rahul - Talent Acquisition Specialist
+    Education: B.Com
+    Summary: Focused on building positive workplace culture and retention strategies.
+    Experience: 0 years of experience working as a Talent Acquisition Specialist.
+    Skills: Labor Law, Conflict Resolution, Onboarding, Recruitment, Performance Management, Payroll, HRIS
+    Tools: Excel, Workday, SAP SuccessFactors",HR
+"Pooja - SEO Specialist
+    Education: B.Com
+    Summary: Enjoys crafting data driven marketing campaigns that convert.
+    Experience: 1 years of experience working as a SEO Specialist.
+    Skills: Social Media Marketing, PPC, Google Analytics, Copywriting, Brand Strategy, A/B Testing, Content Marketing
+    Tools: HubSpot, SEMrush, Mailchimp",Digital Marketing
+"Divya - Site Reliability Engineer
+    Education: M.Tech in Computer Engineering
+    Summary: Skilled in container orchestration and cloud native architectures.
+    Experience: 1 years of experience working as a Site Reliability Engineer.
+    Skills: Jenkins, Docker, Kubernetes, Git, Infrastructure as Code, Ansible, Azure
+    Tools: Prometheus, Kubernetes, Jenkins",DevOps
+"Priya - Web Developer
+    Education: B.Tech in Computer Science
+    Summary: Enjoys creating seamless user experiences across devices.
+    Experience: 3 years of experience working as a Web Developer.
+    Skills: PostgreSQL, CSS, Express, TypeScript, MongoDB, Next.js, Redux
+    Tools: Docker, Postman, VS Code",Web Development
